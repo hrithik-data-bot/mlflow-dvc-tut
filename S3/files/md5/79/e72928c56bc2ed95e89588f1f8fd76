@@ -1,0 +1,1026 @@
+age,sex,cp,trestbps,chol,fbs,restecg,thalach,exang,oldpeak,slope,ca,thal,target
+52,Male,typical angina,125,212,0,having ST-T wave abnormality,168,0,1.0,downsloping,2,reversable defect,0
+53,Male,typical angina,140,203,1,normal,155,1,3.1,upsloping,0,reversable defect,0
+70,Male,typical angina,145,174,0,having ST-T wave abnormality,125,1,2.6,upsloping,0,reversable defect,0
+61,Male,typical angina,148,203,0,having ST-T wave abnormality,161,0,0.0,downsloping,1,reversable defect,0
+62,Female,typical angina,138,294,1,having ST-T wave abnormality,106,0,1.9,flat,3,normal,0
+58,Female,typical angina,100,248,0,normal,122,0,1.0,flat,0,normal,1
+58,Male,typical angina,114,318,0,showing probable or definite left ventricular hypertrophy,140,0,4.4,upsloping,3,fixed defect,0
+55,Male,typical angina,160,289,0,normal,145,1,0.8,flat,1,reversable defect,0
+46,Male,typical angina,120,249,0,normal,144,0,0.8,downsloping,0,reversable defect,0
+54,Male,typical angina,122,286,0,normal,116,1,3.2,flat,2,normal,0
+71,Female,typical angina,112,149,0,having ST-T wave abnormality,125,0,1.6,flat,0,normal,1
+43,Female,typical angina,132,341,1,normal,136,1,3.0,flat,0,reversable defect,0
+34,Female,atypical angina,118,210,0,having ST-T wave abnormality,192,0,0.7,downsloping,0,normal,1
+51,Male,typical angina,140,298,0,having ST-T wave abnormality,122,1,4.2,flat,3,reversable defect,0
+52,Male,typical angina,128,204,1,having ST-T wave abnormality,156,1,1.0,flat,0,error,0
+34,Female,atypical angina,118,210,0,having ST-T wave abnormality,192,0,0.7,downsloping,0,normal,1
+51,Female,non-anginal pain,140,308,0,normal,142,0,1.5,downsloping,1,normal,1
+54,Male,typical angina,124,266,0,normal,109,1,2.2,flat,1,reversable defect,0
+50,Female,atypical angina,120,244,0,having ST-T wave abnormality,162,0,1.1,downsloping,0,normal,1
+58,Male,non-anginal pain,140,211,1,normal,165,0,0.0,downsloping,0,normal,1
+60,Male,non-anginal pain,140,185,0,normal,155,0,3.0,flat,0,normal,0
+67,Female,typical angina,106,223,0,having ST-T wave abnormality,142,0,0.3,downsloping,2,normal,1
+45,Male,typical angina,104,208,0,normal,148,1,3.0,flat,0,normal,1
+63,Female,non-anginal pain,135,252,0,normal,172,0,0.0,downsloping,0,normal,1
+42,Female,non-anginal pain,120,209,0,having ST-T wave abnormality,173,0,0.0,flat,0,normal,1
+61,Female,typical angina,145,307,0,normal,146,1,1.0,flat,0,reversable defect,0
+44,Male,non-anginal pain,130,233,0,having ST-T wave abnormality,179,1,0.4,downsloping,0,normal,1
+58,Female,atypical angina,136,319,1,normal,152,0,0.0,downsloping,2,normal,0
+56,Male,non-anginal pain,130,256,1,normal,142,1,0.6,flat,1,fixed defect,0
+55,Female,typical angina,180,327,0,showing probable or definite left ventricular hypertrophy,117,1,3.4,flat,0,normal,0
+44,Male,typical angina,120,169,0,having ST-T wave abnormality,144,1,2.8,upsloping,0,fixed defect,0
+50,Female,atypical angina,120,244,0,having ST-T wave abnormality,162,0,1.1,downsloping,0,normal,1
+57,Male,typical angina,130,131,0,having ST-T wave abnormality,115,1,1.2,flat,1,reversable defect,0
+70,Male,non-anginal pain,160,269,0,having ST-T wave abnormality,112,1,2.9,flat,1,reversable defect,0
+50,Male,non-anginal pain,129,196,0,having ST-T wave abnormality,163,0,0.0,downsloping,0,normal,1
+46,Male,non-anginal pain,150,231,0,having ST-T wave abnormality,147,0,3.6,flat,0,normal,0
+51,Male,asymptomatic,125,213,0,normal,125,1,1.4,downsloping,1,normal,1
+59,Male,typical angina,138,271,0,normal,182,0,0.0,downsloping,0,normal,1
+64,Male,typical angina,128,263,0,having ST-T wave abnormality,105,1,0.2,flat,1,reversable defect,1
+57,Male,non-anginal pain,128,229,0,normal,150,0,0.4,flat,1,reversable defect,0
+65,Female,non-anginal pain,160,360,0,normal,151,0,0.8,downsloping,0,normal,1
+54,Male,non-anginal pain,120,258,0,normal,147,0,0.4,flat,0,reversable defect,1
+61,Female,typical angina,130,330,0,normal,169,0,0.0,downsloping,0,normal,0
+46,Male,typical angina,120,249,0,normal,144,0,0.8,downsloping,0,reversable defect,0
+55,Female,atypical angina,132,342,0,having ST-T wave abnormality,166,0,1.2,downsloping,0,normal,1
+42,Male,typical angina,140,226,0,having ST-T wave abnormality,178,0,0.0,downsloping,0,normal,1
+41,Male,atypical angina,135,203,0,having ST-T wave abnormality,132,0,0.0,flat,0,fixed defect,1
+66,Female,typical angina,178,228,1,having ST-T wave abnormality,165,1,1.0,flat,2,reversable defect,0
+66,Female,non-anginal pain,146,278,0,normal,152,0,0.0,flat,1,normal,1
+60,Male,typical angina,117,230,1,having ST-T wave abnormality,160,1,1.4,downsloping,2,reversable defect,0
+58,Female,asymptomatic,150,283,1,normal,162,0,1.0,downsloping,0,normal,1
+57,Female,typical angina,140,241,0,having ST-T wave abnormality,123,1,0.2,flat,0,reversable defect,0
+38,Male,non-anginal pain,138,175,0,having ST-T wave abnormality,173,0,0.0,downsloping,4,normal,1
+49,Male,non-anginal pain,120,188,0,having ST-T wave abnormality,139,0,2.0,flat,3,reversable defect,0
+55,Male,typical angina,140,217,0,having ST-T wave abnormality,111,1,5.6,upsloping,0,reversable defect,0
+55,Male,typical angina,140,217,0,having ST-T wave abnormality,111,1,5.6,upsloping,0,reversable defect,0
+56,Male,asymptomatic,120,193,0,normal,162,0,1.9,flat,0,reversable defect,1
+48,Male,atypical angina,130,245,0,normal,180,0,0.2,flat,0,normal,1
+67,Male,non-anginal pain,152,212,0,normal,150,0,0.8,flat,0,reversable defect,0
+57,Male,atypical angina,154,232,0,normal,164,0,0.0,downsloping,1,normal,0
+29,Male,atypical angina,130,204,0,normal,202,0,0.0,downsloping,0,normal,1
+66,Female,non-anginal pain,146,278,0,normal,152,0,0.0,flat,1,normal,1
+67,Male,typical angina,100,299,0,normal,125,1,0.9,flat,2,normal,0
+59,Male,non-anginal pain,150,212,1,having ST-T wave abnormality,157,0,1.6,downsloping,0,normal,1
+29,Male,atypical angina,130,204,0,normal,202,0,0.0,downsloping,0,normal,1
+59,Male,asymptomatic,170,288,0,normal,159,0,0.2,flat,0,reversable defect,0
+53,Male,non-anginal pain,130,197,1,normal,152,0,1.2,upsloping,0,normal,1
+42,Male,typical angina,136,315,0,having ST-T wave abnormality,125,1,1.8,flat,0,fixed defect,0
+37,Female,non-anginal pain,120,215,0,having ST-T wave abnormality,170,0,0.0,downsloping,0,normal,1
+62,Female,typical angina,160,164,0,normal,145,0,6.2,upsloping,3,reversable defect,0
+59,Male,typical angina,170,326,0,normal,140,1,3.4,upsloping,0,reversable defect,0
+61,Male,typical angina,140,207,0,normal,138,1,1.9,downsloping,1,reversable defect,0
+56,Male,typical angina,125,249,1,normal,144,1,1.2,flat,1,normal,0
+59,Male,typical angina,140,177,0,having ST-T wave abnormality,162,1,0.0,downsloping,1,reversable defect,0
+48,Male,typical angina,130,256,1,normal,150,1,0.0,downsloping,2,reversable defect,0
+47,Male,non-anginal pain,138,257,0,normal,156,0,0.0,downsloping,0,normal,1
+48,Male,non-anginal pain,124,255,1,having ST-T wave abnormality,175,0,0.0,downsloping,2,normal,1
+63,Male,typical angina,140,187,0,normal,144,1,4.0,downsloping,2,reversable defect,0
+52,Male,atypical angina,134,201,0,having ST-T wave abnormality,158,0,0.8,downsloping,1,normal,1
+52,Male,atypical angina,134,201,0,having ST-T wave abnormality,158,0,0.8,downsloping,1,normal,1
+50,Male,non-anginal pain,140,233,0,having ST-T wave abnormality,163,0,0.6,flat,1,reversable defect,0
+49,Male,non-anginal pain,118,149,0,normal,126,0,0.8,downsloping,3,normal,0
+46,Male,non-anginal pain,150,231,0,having ST-T wave abnormality,147,0,3.6,flat,0,normal,0
+38,Male,non-anginal pain,138,175,0,having ST-T wave abnormality,173,0,0.0,downsloping,4,normal,1
+37,Female,non-anginal pain,120,215,0,having ST-T wave abnormality,170,0,0.0,downsloping,0,normal,1
+44,Male,atypical angina,120,220,0,having ST-T wave abnormality,170,0,0.0,downsloping,0,normal,1
+58,Male,non-anginal pain,140,211,1,normal,165,0,0.0,downsloping,0,normal,1
+59,Female,typical angina,174,249,0,having ST-T wave abnormality,143,1,0.0,flat,0,normal,0
+62,Female,typical angina,140,268,0,normal,160,0,3.6,upsloping,2,normal,0
+68,Male,typical angina,144,193,1,having ST-T wave abnormality,141,0,3.4,flat,2,reversable defect,0
+54,Female,non-anginal pain,108,267,0,normal,167,0,0.0,downsloping,0,normal,1
+62,Female,typical angina,124,209,0,having ST-T wave abnormality,163,0,0.0,downsloping,0,normal,1
+63,Male,typical angina,140,187,0,normal,144,1,4.0,downsloping,2,reversable defect,0
+44,Male,typical angina,120,169,0,having ST-T wave abnormality,144,1,2.8,upsloping,0,fixed defect,0
+62,Male,atypical angina,128,208,1,normal,140,0,0.0,downsloping,0,normal,1
+45,Female,typical angina,138,236,0,normal,152,1,0.2,flat,0,normal,1
+57,Female,typical angina,128,303,0,normal,159,0,0.0,downsloping,1,normal,1
+53,Male,typical angina,123,282,0,having ST-T wave abnormality,95,1,2.0,flat,2,reversable defect,0
+65,Male,typical angina,110,248,0,normal,158,0,0.6,downsloping,2,fixed defect,0
+76,Female,non-anginal pain,140,197,0,showing probable or definite left ventricular hypertrophy,116,0,1.1,flat,0,normal,1
+43,Female,non-anginal pain,122,213,0,having ST-T wave abnormality,165,0,0.2,flat,0,normal,1
+57,Male,non-anginal pain,150,126,1,having ST-T wave abnormality,173,0,0.2,downsloping,1,reversable defect,1
+54,Male,atypical angina,108,309,0,having ST-T wave abnormality,156,0,0.0,downsloping,0,reversable defect,1
+47,Male,non-anginal pain,138,257,0,normal,156,0,0.0,downsloping,0,normal,1
+52,Male,asymptomatic,118,186,0,normal,190,0,0.0,flat,0,fixed defect,1
+47,Male,typical angina,110,275,0,normal,118,1,1.0,flat,1,normal,0
+51,Male,typical angina,140,299,0,having ST-T wave abnormality,173,1,1.6,downsloping,0,reversable defect,0
+62,Male,atypical angina,120,281,0,normal,103,0,1.4,flat,1,reversable defect,0
+40,Male,typical angina,152,223,0,having ST-T wave abnormality,181,0,0.0,downsloping,0,reversable defect,0
+54,Male,typical angina,110,206,0,normal,108,1,0.0,flat,1,normal,0
+44,Male,typical angina,110,197,0,normal,177,0,0.0,downsloping,1,normal,0
+53,Male,typical angina,142,226,0,normal,111,1,0.0,downsloping,0,reversable defect,1
+48,Male,typical angina,130,256,1,normal,150,1,0.0,downsloping,2,reversable defect,0
+57,Male,typical angina,110,335,0,having ST-T wave abnormality,143,1,3.0,flat,1,reversable defect,0
+59,Male,non-anginal pain,126,218,1,having ST-T wave abnormality,134,0,2.2,flat,1,fixed defect,0
+61,Female,typical angina,145,307,0,normal,146,1,1.0,flat,0,reversable defect,0
+63,Male,typical angina,130,254,0,normal,147,0,1.4,flat,1,reversable defect,0
+43,Male,typical angina,120,177,0,normal,120,1,2.5,flat,0,reversable defect,0
+29,Male,atypical angina,130,204,0,normal,202,0,0.0,downsloping,0,normal,1
+42,Male,atypical angina,120,295,0,having ST-T wave abnormality,162,0,0.0,downsloping,0,normal,1
+54,Male,atypical angina,108,309,0,having ST-T wave abnormality,156,0,0.0,downsloping,0,reversable defect,1
+44,Male,typical angina,120,169,0,having ST-T wave abnormality,144,1,2.8,upsloping,0,fixed defect,0
+60,Male,typical angina,145,282,0,normal,142,1,2.8,flat,2,reversable defect,0
+65,Female,non-anginal pain,140,417,1,normal,157,0,0.8,downsloping,1,normal,1
+61,Male,typical angina,120,260,0,having ST-T wave abnormality,140,1,3.6,flat,1,reversable defect,0
+60,Female,asymptomatic,150,240,0,having ST-T wave abnormality,171,0,0.9,downsloping,0,normal,1
+66,Male,typical angina,120,302,0,normal,151,0,0.4,flat,0,normal,1
+53,Male,non-anginal pain,130,197,1,normal,152,0,1.2,upsloping,0,normal,1
+52,Male,non-anginal pain,138,223,0,having ST-T wave abnormality,169,0,0.0,downsloping,4,normal,1
+57,Male,typical angina,140,192,0,having ST-T wave abnormality,148,0,0.4,flat,0,fixed defect,1
+60,Female,asymptomatic,150,240,0,having ST-T wave abnormality,171,0,0.9,downsloping,0,normal,1
+51,Female,non-anginal pain,130,256,0,normal,149,0,0.5,downsloping,0,normal,1
+41,Male,atypical angina,135,203,0,having ST-T wave abnormality,132,0,0.0,flat,0,fixed defect,1
+50,Male,non-anginal pain,129,196,0,having ST-T wave abnormality,163,0,0.0,downsloping,0,normal,1
+54,Male,atypical angina,108,309,0,having ST-T wave abnormality,156,0,0.0,downsloping,0,reversable defect,1
+58,Female,typical angina,170,225,1,normal,146,1,2.8,flat,2,fixed defect,0
+55,Female,atypical angina,132,342,0,having ST-T wave abnormality,166,0,1.2,downsloping,0,normal,1
+64,Female,typical angina,180,325,0,having ST-T wave abnormality,154,1,0.0,downsloping,0,normal,1
+47,Male,non-anginal pain,138,257,0,normal,156,0,0.0,downsloping,0,normal,1
+41,Male,atypical angina,110,235,0,having ST-T wave abnormality,153,0,0.0,downsloping,0,normal,1
+57,Male,typical angina,152,274,0,having ST-T wave abnormality,88,1,1.2,flat,1,reversable defect,0
+63,Female,typical angina,124,197,0,having ST-T wave abnormality,136,1,0.0,flat,0,normal,0
+61,Male,asymptomatic,134,234,0,having ST-T wave abnormality,145,0,2.6,flat,2,normal,0
+34,Male,asymptomatic,118,182,0,normal,174,0,0.0,downsloping,0,normal,1
+47,Male,typical angina,112,204,0,having ST-T wave abnormality,143,0,0.1,downsloping,0,normal,1
+40,Male,typical angina,110,167,0,normal,114,1,2.0,flat,0,reversable defect,0
+51,Female,non-anginal pain,120,295,0,normal,157,0,0.6,downsloping,0,normal,1
+41,Male,typical angina,110,172,0,normal,158,0,0.0,downsloping,0,reversable defect,0
+52,Male,asymptomatic,152,298,1,having ST-T wave abnormality,178,0,1.2,flat,0,reversable defect,1
+39,Male,non-anginal pain,140,321,0,normal,182,0,0.0,downsloping,0,normal,1
+58,Male,typical angina,114,318,0,showing probable or definite left ventricular hypertrophy,140,0,4.4,upsloping,3,fixed defect,0
+54,Male,atypical angina,192,283,0,normal,195,0,0.0,downsloping,1,reversable defect,0
+58,Male,typical angina,125,300,0,normal,171,0,0.0,downsloping,2,reversable defect,0
+54,Male,non-anginal pain,120,258,0,normal,147,0,0.4,flat,0,reversable defect,1
+63,Male,typical angina,130,330,1,normal,132,1,1.8,downsloping,3,reversable defect,0
+54,Male,atypical angina,108,309,0,having ST-T wave abnormality,156,0,0.0,downsloping,0,reversable defect,1
+40,Male,asymptomatic,140,199,0,having ST-T wave abnormality,178,1,1.4,downsloping,0,reversable defect,1
+54,Male,non-anginal pain,120,258,0,normal,147,0,0.4,flat,0,reversable defect,1
+67,Female,non-anginal pain,115,564,0,normal,160,0,1.6,flat,0,reversable defect,1
+41,Male,atypical angina,120,157,0,having ST-T wave abnormality,182,0,0.0,downsloping,0,normal,1
+77,Male,typical angina,125,304,0,normal,162,1,0.0,downsloping,3,normal,0
+51,Male,non-anginal pain,100,222,0,having ST-T wave abnormality,143,1,1.2,flat,0,normal,1
+77,Male,typical angina,125,304,0,normal,162,1,0.0,downsloping,3,normal,0
+48,Male,typical angina,124,274,0,normal,166,0,0.5,flat,0,reversable defect,0
+56,Male,typical angina,125,249,1,normal,144,1,1.2,flat,1,normal,0
+59,Male,typical angina,170,326,0,normal,140,1,3.4,upsloping,0,reversable defect,0
+56,Male,typical angina,132,184,0,normal,105,1,2.1,flat,1,fixed defect,0
+57,Female,typical angina,120,354,0,having ST-T wave abnormality,163,1,0.6,downsloping,0,normal,1
+43,Male,non-anginal pain,130,315,0,having ST-T wave abnormality,162,0,1.9,downsloping,1,normal,1
+45,Female,atypical angina,112,160,0,having ST-T wave abnormality,138,0,0.0,flat,0,normal,1
+43,Male,typical angina,150,247,0,having ST-T wave abnormality,171,0,1.5,downsloping,0,normal,1
+56,Male,typical angina,130,283,1,normal,103,1,1.6,upsloping,0,reversable defect,0
+56,Male,atypical angina,120,240,0,having ST-T wave abnormality,169,0,0.0,upsloping,0,normal,1
+39,Female,non-anginal pain,94,199,0,having ST-T wave abnormality,179,0,0.0,downsloping,0,normal,1
+54,Male,typical angina,110,239,0,having ST-T wave abnormality,126,1,2.8,flat,1,reversable defect,0
+56,Female,typical angina,200,288,1,normal,133,1,4.0,upsloping,2,reversable defect,0
+56,Male,typical angina,130,283,1,normal,103,1,1.6,upsloping,0,reversable defect,0
+64,Male,typical angina,120,246,0,normal,96,1,2.2,upsloping,1,normal,0
+44,Male,typical angina,110,197,0,normal,177,0,0.0,downsloping,1,normal,0
+56,Female,typical angina,134,409,0,normal,150,1,1.9,flat,2,reversable defect,0
+63,Male,typical angina,140,187,0,normal,144,1,4.0,downsloping,2,reversable defect,0
+64,Male,asymptomatic,110,211,0,normal,144,1,1.8,flat,0,normal,1
+60,Male,typical angina,140,293,0,normal,170,0,1.2,flat,2,reversable defect,0
+42,Male,non-anginal pain,130,180,0,having ST-T wave abnormality,150,0,0.0,downsloping,0,normal,1
+45,Male,atypical angina,128,308,0,normal,170,0,0.0,downsloping,0,normal,1
+57,Male,typical angina,165,289,1,normal,124,0,1.0,flat,3,reversable defect,0
+40,Male,typical angina,110,167,0,normal,114,1,2.0,flat,0,reversable defect,0
+56,Male,typical angina,125,249,1,normal,144,1,1.2,flat,1,normal,0
+63,Male,typical angina,130,254,0,normal,147,0,1.4,flat,1,reversable defect,0
+64,Male,non-anginal pain,125,309,0,having ST-T wave abnormality,131,1,1.8,flat,0,reversable defect,0
+41,Male,non-anginal pain,112,250,0,having ST-T wave abnormality,179,0,0.0,downsloping,0,normal,1
+56,Male,atypical angina,130,221,0,normal,163,0,0.0,downsloping,0,reversable defect,1
+67,Female,non-anginal pain,115,564,0,normal,160,0,1.6,flat,0,reversable defect,1
+69,Male,asymptomatic,160,234,1,normal,131,0,0.1,flat,1,normal,1
+67,Male,typical angina,160,286,0,normal,108,1,1.5,flat,3,normal,0
+59,Male,non-anginal pain,150,212,1,having ST-T wave abnormality,157,0,1.6,downsloping,0,normal,1
+58,Male,typical angina,100,234,0,having ST-T wave abnormality,156,0,0.1,downsloping,1,reversable defect,0
+45,Male,typical angina,115,260,0,normal,185,0,0.0,downsloping,0,normal,1
+60,Female,non-anginal pain,102,318,0,having ST-T wave abnormality,160,0,0.0,downsloping,1,normal,1
+50,Male,typical angina,144,200,0,normal,126,1,0.9,flat,0,reversable defect,0
+62,Female,typical angina,124,209,0,having ST-T wave abnormality,163,0,0.0,downsloping,0,normal,1
+34,Male,asymptomatic,118,182,0,normal,174,0,0.0,downsloping,0,normal,1
+52,Male,asymptomatic,152,298,1,having ST-T wave abnormality,178,0,1.2,flat,0,reversable defect,1
+64,Male,asymptomatic,170,227,0,normal,155,0,0.6,flat,0,reversable defect,1
+66,Female,non-anginal pain,146,278,0,normal,152,0,0.0,flat,1,normal,1
+42,Male,asymptomatic,148,244,0,normal,178,0,0.8,downsloping,2,normal,1
+59,Male,non-anginal pain,126,218,1,having ST-T wave abnormality,134,0,2.2,flat,1,fixed defect,0
+41,Male,non-anginal pain,112,250,0,having ST-T wave abnormality,179,0,0.0,downsloping,0,normal,1
+38,Male,non-anginal pain,138,175,0,having ST-T wave abnormality,173,0,0.0,downsloping,4,normal,1
+62,Male,atypical angina,120,281,0,normal,103,0,1.4,flat,1,reversable defect,0
+42,Male,non-anginal pain,120,240,1,having ST-T wave abnormality,194,0,0.8,upsloping,0,reversable defect,1
+67,Male,typical angina,100,299,0,normal,125,1,0.9,flat,2,normal,0
+50,Male,typical angina,150,243,0,normal,128,0,2.6,flat,0,reversable defect,0
+43,Male,non-anginal pain,130,315,0,having ST-T wave abnormality,162,0,1.9,downsloping,1,normal,1
+45,Male,atypical angina,128,308,0,normal,170,0,0.0,downsloping,0,normal,1
+49,Male,atypical angina,130,266,0,having ST-T wave abnormality,171,0,0.6,downsloping,0,normal,1
+65,Male,typical angina,135,254,0,normal,127,0,2.8,flat,1,reversable defect,0
+41,Male,atypical angina,120,157,0,having ST-T wave abnormality,182,0,0.0,downsloping,0,normal,1
+46,Male,typical angina,140,311,0,having ST-T wave abnormality,120,1,1.8,flat,2,reversable defect,0
+54,Male,typical angina,122,286,0,normal,116,1,3.2,flat,2,normal,0
+57,Female,atypical angina,130,236,0,normal,174,0,0.0,flat,1,normal,0
+63,Male,typical angina,130,254,0,normal,147,0,1.4,flat,1,reversable defect,0
+64,Male,asymptomatic,110,211,0,normal,144,1,1.8,flat,0,normal,1
+39,Female,non-anginal pain,94,199,0,having ST-T wave abnormality,179,0,0.0,downsloping,0,normal,1
+51,Male,typical angina,140,261,0,normal,186,1,0.0,downsloping,0,normal,1
+54,Male,non-anginal pain,150,232,0,normal,165,0,1.6,downsloping,0,reversable defect,1
+49,Male,non-anginal pain,118,149,0,normal,126,0,0.8,downsloping,3,normal,0
+44,Female,non-anginal pain,118,242,0,having ST-T wave abnormality,149,0,0.3,flat,1,normal,1
+52,Male,atypical angina,128,205,1,having ST-T wave abnormality,184,0,0.0,downsloping,0,normal,1
+66,Female,typical angina,178,228,1,having ST-T wave abnormality,165,1,1.0,flat,2,reversable defect,0
+58,Male,typical angina,125,300,0,normal,171,0,0.0,downsloping,2,reversable defect,0
+56,Male,atypical angina,120,236,0,having ST-T wave abnormality,178,0,0.8,downsloping,0,normal,1
+60,Male,typical angina,125,258,0,normal,141,1,2.8,flat,1,reversable defect,0
+41,Female,atypical angina,126,306,0,having ST-T wave abnormality,163,0,0.0,downsloping,0,normal,1
+49,Female,typical angina,130,269,0,having ST-T wave abnormality,163,0,0.0,downsloping,0,normal,1
+64,Male,asymptomatic,170,227,0,normal,155,0,0.6,flat,0,reversable defect,1
+49,Male,non-anginal pain,118,149,0,normal,126,0,0.8,downsloping,3,normal,0
+57,Male,atypical angina,124,261,0,having ST-T wave abnormality,141,0,0.3,downsloping,0,reversable defect,0
+60,Male,typical angina,117,230,1,having ST-T wave abnormality,160,1,1.4,downsloping,2,reversable defect,0
+62,Female,typical angina,150,244,0,having ST-T wave abnormality,154,1,1.4,flat,0,normal,0
+54,Female,atypical angina,132,288,1,normal,159,1,0.0,downsloping,1,normal,1
+67,Male,non-anginal pain,152,212,0,normal,150,0,0.8,flat,0,reversable defect,0
+38,Male,non-anginal pain,138,175,0,having ST-T wave abnormality,173,0,0.0,downsloping,4,normal,1
+60,Male,non-anginal pain,140,185,0,normal,155,0,3.0,flat,0,normal,0
+51,Male,non-anginal pain,125,245,1,normal,166,0,2.4,flat,0,normal,1
+44,Male,atypical angina,130,219,0,normal,188,0,0.0,downsloping,0,normal,1
+54,Male,atypical angina,192,283,0,normal,195,0,0.0,downsloping,1,reversable defect,0
+46,Male,typical angina,140,311,0,having ST-T wave abnormality,120,1,1.8,flat,2,reversable defect,0
+39,Female,non-anginal pain,138,220,0,having ST-T wave abnormality,152,0,0.0,flat,0,normal,1
+42,Male,non-anginal pain,130,180,0,having ST-T wave abnormality,150,0,0.0,downsloping,0,normal,1
+47,Male,typical angina,110,275,0,normal,118,1,1.0,flat,1,normal,0
+45,Female,atypical angina,112,160,0,having ST-T wave abnormality,138,0,0.0,flat,0,normal,1
+55,Male,typical angina,132,353,0,having ST-T wave abnormality,132,1,1.2,flat,1,reversable defect,0
+57,Male,typical angina,165,289,1,normal,124,0,1.0,flat,3,reversable defect,0
+35,Male,typical angina,120,198,0,having ST-T wave abnormality,130,1,1.6,flat,0,reversable defect,0
+62,Female,typical angina,140,394,0,normal,157,0,1.2,flat,0,normal,1
+35,Female,typical angina,138,183,0,having ST-T wave abnormality,182,0,1.4,downsloping,0,normal,1
+64,Female,typical angina,180,325,0,having ST-T wave abnormality,154,1,0.0,downsloping,0,normal,1
+38,Male,asymptomatic,120,231,0,having ST-T wave abnormality,182,1,3.8,flat,0,reversable defect,0
+66,Male,typical angina,120,302,0,normal,151,0,0.4,flat,0,normal,1
+44,Male,non-anginal pain,120,226,0,having ST-T wave abnormality,169,0,0.0,downsloping,0,normal,1
+54,Male,non-anginal pain,150,232,0,normal,165,0,1.6,downsloping,0,reversable defect,1
+48,Male,typical angina,122,222,0,normal,186,0,0.0,downsloping,0,normal,1
+55,Female,atypical angina,132,342,0,having ST-T wave abnormality,166,0,1.2,downsloping,0,normal,1
+58,Female,typical angina,170,225,1,normal,146,1,2.8,flat,2,fixed defect,0
+45,Male,typical angina,104,208,0,normal,148,1,3.0,flat,0,normal,1
+53,Male,typical angina,123,282,0,having ST-T wave abnormality,95,1,2.0,flat,2,reversable defect,0
+67,Male,typical angina,120,237,0,having ST-T wave abnormality,71,0,1.0,flat,0,normal,0
+58,Male,non-anginal pain,132,224,0,normal,173,0,3.2,downsloping,2,reversable defect,0
+71,Female,non-anginal pain,110,265,1,normal,130,0,0.0,downsloping,1,normal,1
+43,Male,typical angina,110,211,0,having ST-T wave abnormality,161,0,0.0,downsloping,0,reversable defect,1
+44,Male,atypical angina,120,263,0,having ST-T wave abnormality,173,0,0.0,downsloping,0,reversable defect,1
+39,Female,non-anginal pain,138,220,0,having ST-T wave abnormality,152,0,0.0,flat,0,normal,1
+54,Male,typical angina,110,206,0,normal,108,1,0.0,flat,1,normal,0
+66,Male,typical angina,160,228,0,normal,138,0,2.3,downsloping,0,fixed defect,1
+56,Male,typical angina,130,283,1,normal,103,1,1.6,upsloping,0,reversable defect,0
+57,Male,typical angina,132,207,0,having ST-T wave abnormality,168,1,0.0,downsloping,0,reversable defect,1
+44,Male,atypical angina,130,219,0,normal,188,0,0.0,downsloping,0,normal,1
+55,Male,typical angina,160,289,0,normal,145,1,0.8,flat,1,reversable defect,0
+41,Female,atypical angina,105,198,0,having ST-T wave abnormality,168,0,0.0,downsloping,1,normal,1
+45,Female,atypical angina,130,234,0,normal,175,0,0.6,flat,0,normal,1
+35,Male,atypical angina,122,192,0,having ST-T wave abnormality,174,0,0.0,downsloping,0,normal,1
+41,Female,atypical angina,130,204,0,normal,172,0,1.4,downsloping,0,normal,1
+64,Male,asymptomatic,110,211,0,normal,144,1,1.8,flat,0,normal,1
+58,Male,non-anginal pain,132,224,0,normal,173,0,3.2,downsloping,2,reversable defect,0
+71,Female,non-anginal pain,110,265,1,normal,130,0,0.0,downsloping,1,normal,1
+64,Female,non-anginal pain,140,313,0,having ST-T wave abnormality,133,0,0.2,downsloping,0,reversable defect,1
+71,Female,atypical angina,160,302,0,having ST-T wave abnormality,162,0,0.4,downsloping,2,normal,1
+58,Female,non-anginal pain,120,340,0,having ST-T wave abnormality,172,0,0.0,downsloping,0,normal,1
+40,Male,typical angina,152,223,0,having ST-T wave abnormality,181,0,0.0,downsloping,0,reversable defect,0
+52,Male,non-anginal pain,138,223,0,having ST-T wave abnormality,169,0,0.0,downsloping,4,normal,1
+58,Male,typical angina,128,259,0,normal,130,1,3.0,flat,2,reversable defect,0
+61,Male,non-anginal pain,150,243,1,having ST-T wave abnormality,137,1,1.0,flat,0,normal,1
+59,Male,non-anginal pain,150,212,1,having ST-T wave abnormality,157,0,1.6,downsloping,0,normal,1
+56,Female,typical angina,200,288,1,normal,133,1,4.0,upsloping,2,reversable defect,0
+67,Male,typical angina,100,299,0,normal,125,1,0.9,flat,2,normal,0
+67,Male,typical angina,120,237,0,having ST-T wave abnormality,71,0,1.0,flat,0,normal,0
+58,Male,typical angina,150,270,0,normal,111,1,0.8,downsloping,0,reversable defect,0
+35,Male,atypical angina,122,192,0,having ST-T wave abnormality,174,0,0.0,downsloping,0,normal,1
+52,Male,atypical angina,120,325,0,having ST-T wave abnormality,172,0,0.2,downsloping,0,normal,1
+46,Female,atypical angina,105,204,0,having ST-T wave abnormality,172,0,0.0,downsloping,0,normal,1
+51,Male,non-anginal pain,94,227,0,having ST-T wave abnormality,154,1,0.0,downsloping,1,reversable defect,1
+55,Female,atypical angina,132,342,0,having ST-T wave abnormality,166,0,1.2,downsloping,0,normal,1
+60,Male,typical angina,145,282,0,normal,142,1,2.8,flat,2,reversable defect,0
+52,Female,non-anginal pain,136,196,0,normal,169,0,0.1,flat,0,normal,1
+62,Male,typical angina,120,267,0,having ST-T wave abnormality,99,1,1.8,flat,2,reversable defect,0
+44,Female,non-anginal pain,118,242,0,having ST-T wave abnormality,149,0,0.3,flat,1,normal,1
+44,Male,atypical angina,120,220,0,having ST-T wave abnormality,170,0,0.0,downsloping,0,normal,1
+59,Male,non-anginal pain,126,218,1,having ST-T wave abnormality,134,0,2.2,flat,1,fixed defect,0
+56,Female,atypical angina,140,294,0,normal,153,0,1.3,flat,0,normal,1
+61,Male,typical angina,120,260,0,having ST-T wave abnormality,140,1,3.6,flat,1,reversable defect,0
+48,Male,typical angina,130,256,1,normal,150,1,0.0,downsloping,2,reversable defect,0
+70,Male,non-anginal pain,160,269,0,having ST-T wave abnormality,112,1,2.9,flat,1,reversable defect,0
+74,Female,atypical angina,120,269,0,normal,121,1,0.2,downsloping,1,normal,1
+40,Male,asymptomatic,140,199,0,having ST-T wave abnormality,178,1,1.4,downsloping,0,reversable defect,1
+42,Male,asymptomatic,148,244,0,normal,178,0,0.8,downsloping,2,normal,1
+64,Female,non-anginal pain,140,313,0,having ST-T wave abnormality,133,0,0.2,downsloping,0,reversable defect,1
+63,Female,non-anginal pain,135,252,0,normal,172,0,0.0,downsloping,0,normal,1
+59,Male,typical angina,140,177,0,having ST-T wave abnormality,162,1,0.0,downsloping,1,reversable defect,0
+53,Female,non-anginal pain,128,216,0,normal,115,0,0.0,downsloping,0,error,1
+53,Female,typical angina,130,264,0,normal,143,0,0.4,flat,0,normal,1
+48,Female,non-anginal pain,130,275,0,having ST-T wave abnormality,139,0,0.2,downsloping,0,normal,1
+45,Male,typical angina,142,309,0,normal,147,1,0.0,flat,3,reversable defect,0
+66,Male,atypical angina,160,246,0,having ST-T wave abnormality,120,1,0.0,flat,3,fixed defect,0
+48,Male,atypical angina,130,245,0,normal,180,0,0.2,flat,0,normal,1
+56,Female,atypical angina,140,294,0,normal,153,0,1.3,flat,0,normal,1
+54,Male,atypical angina,192,283,0,normal,195,0,0.0,downsloping,1,reversable defect,0
+57,Male,typical angina,150,276,0,normal,112,1,0.6,flat,1,fixed defect,0
+70,Male,typical angina,130,322,0,normal,109,0,2.4,flat,3,normal,0
+53,Female,non-anginal pain,128,216,0,normal,115,0,0.0,downsloping,0,error,1
+37,Female,non-anginal pain,120,215,0,having ST-T wave abnormality,170,0,0.0,downsloping,0,normal,1
+63,Female,typical angina,108,269,0,having ST-T wave abnormality,169,1,1.8,flat,2,normal,0
+37,Male,non-anginal pain,130,250,0,having ST-T wave abnormality,187,0,3.5,upsloping,0,normal,1
+54,Female,non-anginal pain,110,214,0,having ST-T wave abnormality,158,0,1.6,flat,0,normal,1
+60,Male,typical angina,130,206,0,normal,132,1,2.4,flat,2,reversable defect,0
+58,Male,typical angina,150,270,0,normal,111,1,0.8,downsloping,0,reversable defect,0
+57,Male,non-anginal pain,150,126,1,having ST-T wave abnormality,173,0,0.2,downsloping,1,reversable defect,1
+54,Male,non-anginal pain,125,273,0,normal,152,0,0.5,upsloping,1,normal,1
+56,Male,non-anginal pain,130,256,1,normal,142,1,0.6,flat,1,fixed defect,0
+60,Male,typical angina,130,253,0,having ST-T wave abnormality,144,1,1.4,downsloping,1,reversable defect,0
+38,Male,non-anginal pain,138,175,0,having ST-T wave abnormality,173,0,0.0,downsloping,4,normal,1
+44,Male,non-anginal pain,120,226,0,having ST-T wave abnormality,169,0,0.0,downsloping,0,normal,1
+65,Female,non-anginal pain,155,269,0,having ST-T wave abnormality,148,0,0.8,downsloping,0,normal,1
+52,Male,non-anginal pain,172,199,1,having ST-T wave abnormality,162,0,0.5,downsloping,0,reversable defect,1
+41,Male,atypical angina,120,157,0,having ST-T wave abnormality,182,0,0.0,downsloping,0,normal,1
+66,Male,atypical angina,160,246,0,having ST-T wave abnormality,120,1,0.0,flat,3,fixed defect,0
+50,Male,typical angina,150,243,0,normal,128,0,2.6,flat,0,reversable defect,0
+54,Female,non-anginal pain,108,267,0,normal,167,0,0.0,downsloping,0,normal,1
+43,Male,typical angina,132,247,1,normal,143,1,0.1,flat,4,reversable defect,0
+62,Female,non-anginal pain,130,263,0,having ST-T wave abnormality,97,0,1.2,flat,1,reversable defect,0
+66,Male,typical angina,120,302,0,normal,151,0,0.4,flat,0,normal,1
+50,Male,typical angina,144,200,0,normal,126,1,0.9,flat,0,reversable defect,0
+57,Male,typical angina,110,335,0,having ST-T wave abnormality,143,1,3.0,flat,1,reversable defect,0
+57,Male,typical angina,110,201,0,having ST-T wave abnormality,126,1,1.5,flat,0,fixed defect,1
+57,Male,atypical angina,124,261,0,having ST-T wave abnormality,141,0,0.3,downsloping,0,reversable defect,0
+46,Female,typical angina,138,243,0,normal,152,1,0.0,flat,0,normal,1
+59,Male,typical angina,164,176,1,normal,90,0,1.0,flat,2,fixed defect,0
+67,Male,typical angina,160,286,0,normal,108,1,1.5,flat,3,normal,0
+59,Male,asymptomatic,134,204,0,having ST-T wave abnormality,162,0,0.8,downsloping,2,normal,0
+53,Female,non-anginal pain,128,216,0,normal,115,0,0.0,downsloping,0,error,1
+48,Male,typical angina,122,222,0,normal,186,0,0.0,downsloping,0,normal,1
+62,Male,non-anginal pain,130,231,0,having ST-T wave abnormality,146,0,1.8,flat,3,reversable defect,1
+43,Female,non-anginal pain,122,213,0,having ST-T wave abnormality,165,0,0.2,flat,0,normal,1
+53,Male,non-anginal pain,130,246,1,normal,173,0,0.0,downsloping,3,normal,1
+57,Female,atypical angina,130,236,0,normal,174,0,0.0,flat,1,normal,0
+53,Male,non-anginal pain,130,246,1,normal,173,0,0.0,downsloping,3,normal,1
+58,Male,non-anginal pain,112,230,0,normal,165,0,2.5,flat,1,reversable defect,0
+48,Male,atypical angina,110,229,0,having ST-T wave abnormality,168,0,1.0,upsloping,0,reversable defect,0
+58,Male,non-anginal pain,105,240,0,normal,154,1,0.6,flat,0,reversable defect,1
+51,Male,non-anginal pain,110,175,0,having ST-T wave abnormality,123,0,0.6,downsloping,0,normal,1
+43,Female,typical angina,132,341,1,normal,136,1,3.0,flat,0,reversable defect,0
+55,Male,typical angina,132,353,0,having ST-T wave abnormality,132,1,1.2,flat,1,reversable defect,0
+54,Female,non-anginal pain,110,214,0,having ST-T wave abnormality,158,0,1.6,flat,0,normal,1
+58,Male,atypical angina,120,284,0,normal,160,0,1.8,flat,0,normal,0
+46,Female,non-anginal pain,142,177,0,normal,160,1,1.4,upsloping,0,normal,1
+66,Male,typical angina,160,228,0,normal,138,0,2.3,downsloping,0,fixed defect,1
+59,Male,atypical angina,140,221,0,having ST-T wave abnormality,164,1,0.0,downsloping,0,normal,1
+64,Female,typical angina,130,303,0,having ST-T wave abnormality,122,0,2.0,flat,2,normal,1
+67,Male,typical angina,120,237,0,having ST-T wave abnormality,71,0,1.0,flat,0,normal,0
+52,Male,asymptomatic,118,186,0,normal,190,0,0.0,flat,0,fixed defect,1
+58,Male,typical angina,146,218,0,having ST-T wave abnormality,105,0,2.0,flat,1,reversable defect,0
+58,Male,non-anginal pain,132,224,0,normal,173,0,3.2,downsloping,2,reversable defect,0
+59,Male,typical angina,110,239,0,normal,142,1,1.2,flat,1,reversable defect,0
+58,Male,typical angina,150,270,0,normal,111,1,0.8,downsloping,0,reversable defect,0
+35,Male,typical angina,126,282,0,normal,156,1,0.0,downsloping,0,reversable defect,0
+51,Male,non-anginal pain,110,175,0,having ST-T wave abnormality,123,0,0.6,downsloping,0,normal,1
+42,Female,non-anginal pain,120,209,0,having ST-T wave abnormality,173,0,0.0,flat,0,normal,1
+77,Male,typical angina,125,304,0,normal,162,1,0.0,downsloping,3,normal,0
+64,Male,typical angina,120,246,0,normal,96,1,2.2,upsloping,1,normal,0
+63,Male,asymptomatic,145,233,1,normal,150,0,2.3,upsloping,0,fixed defect,1
+58,Female,atypical angina,136,319,1,normal,152,0,0.0,downsloping,2,normal,0
+45,Male,asymptomatic,110,264,0,having ST-T wave abnormality,132,0,1.2,flat,0,reversable defect,0
+51,Male,non-anginal pain,110,175,0,having ST-T wave abnormality,123,0,0.6,downsloping,0,normal,1
+62,Female,typical angina,160,164,0,normal,145,0,6.2,upsloping,3,reversable defect,0
+63,Male,typical angina,130,330,1,normal,132,1,1.8,downsloping,3,reversable defect,0
+66,Female,non-anginal pain,146,278,0,normal,152,0,0.0,flat,1,normal,1
+68,Male,non-anginal pain,180,274,1,normal,150,1,1.6,flat,0,reversable defect,0
+40,Male,typical angina,110,167,0,normal,114,1,2.0,flat,0,reversable defect,0
+66,Male,typical angina,160,228,0,normal,138,0,2.3,downsloping,0,fixed defect,1
+63,Male,asymptomatic,145,233,1,normal,150,0,2.3,upsloping,0,fixed defect,1
+49,Male,non-anginal pain,120,188,0,having ST-T wave abnormality,139,0,2.0,flat,3,reversable defect,0
+71,Female,typical angina,112,149,0,having ST-T wave abnormality,125,0,1.6,flat,0,normal,1
+70,Male,atypical angina,156,245,0,normal,143,0,0.0,downsloping,0,normal,1
+46,Female,atypical angina,105,204,0,having ST-T wave abnormality,172,0,0.0,downsloping,0,normal,1
+61,Male,typical angina,140,207,0,normal,138,1,1.9,downsloping,1,reversable defect,0
+56,Male,non-anginal pain,130,256,1,normal,142,1,0.6,flat,1,fixed defect,0
+58,Male,non-anginal pain,140,211,1,normal,165,0,0.0,downsloping,0,normal,1
+58,Male,typical angina,100,234,0,having ST-T wave abnormality,156,0,0.1,downsloping,1,reversable defect,0
+46,Female,typical angina,138,243,0,normal,152,1,0.0,flat,0,normal,1
+46,Male,non-anginal pain,150,231,0,having ST-T wave abnormality,147,0,3.6,flat,0,normal,0
+41,Female,atypical angina,105,198,0,having ST-T wave abnormality,168,0,0.0,downsloping,1,normal,1
+56,Male,typical angina,125,249,1,normal,144,1,1.2,flat,1,normal,0
+57,Male,typical angina,150,276,0,normal,112,1,0.6,flat,1,fixed defect,0
+70,Male,typical angina,130,322,0,normal,109,0,2.4,flat,3,normal,0
+59,Male,asymptomatic,170,288,0,normal,159,0,0.2,flat,0,reversable defect,0
+41,Female,atypical angina,130,204,0,normal,172,0,1.4,downsloping,0,normal,1
+54,Male,non-anginal pain,125,273,0,normal,152,0,0.5,upsloping,1,normal,1
+52,Male,non-anginal pain,138,223,0,having ST-T wave abnormality,169,0,0.0,downsloping,4,normal,1
+62,Female,typical angina,124,209,0,having ST-T wave abnormality,163,0,0.0,downsloping,0,normal,1
+65,Female,non-anginal pain,160,360,0,normal,151,0,0.8,downsloping,0,normal,1
+57,Female,typical angina,128,303,0,normal,159,0,0.0,downsloping,1,normal,1
+42,Female,typical angina,102,265,0,normal,122,0,0.6,flat,0,normal,1
+57,Female,typical angina,120,354,0,having ST-T wave abnormality,163,1,0.6,downsloping,0,normal,1
+58,Female,atypical angina,136,319,1,normal,152,0,0.0,downsloping,2,normal,0
+45,Male,typical angina,142,309,0,normal,147,1,0.0,flat,3,reversable defect,0
+51,Female,typical angina,130,305,0,having ST-T wave abnormality,142,1,1.2,flat,0,reversable defect,0
+54,Female,non-anginal pain,160,201,0,having ST-T wave abnormality,163,0,0.0,downsloping,1,normal,1
+57,Male,non-anginal pain,150,168,0,having ST-T wave abnormality,174,0,1.6,downsloping,0,normal,1
+43,Male,typical angina,132,247,1,normal,143,1,0.1,flat,4,reversable defect,0
+47,Male,non-anginal pain,108,243,0,having ST-T wave abnormality,152,0,0.0,downsloping,0,normal,0
+67,Male,non-anginal pain,152,212,0,normal,150,0,0.8,flat,0,reversable defect,0
+65,Female,typical angina,150,225,0,normal,114,0,1.0,flat,3,reversable defect,0
+60,Female,non-anginal pain,102,318,0,having ST-T wave abnormality,160,0,0.0,downsloping,1,normal,1
+37,Male,non-anginal pain,130,250,0,having ST-T wave abnormality,187,0,3.5,upsloping,0,normal,1
+41,Female,non-anginal pain,112,268,0,normal,172,1,0.0,downsloping,0,normal,1
+57,Female,typical angina,120,354,0,having ST-T wave abnormality,163,1,0.6,downsloping,0,normal,1
+59,Female,typical angina,174,249,0,having ST-T wave abnormality,143,1,0.0,flat,0,normal,0
+67,Male,typical angina,120,229,0,normal,129,1,2.6,flat,2,reversable defect,0
+47,Male,non-anginal pain,130,253,0,having ST-T wave abnormality,179,0,0.0,downsloping,0,normal,1
+58,Male,atypical angina,120,284,0,normal,160,0,1.8,flat,0,normal,0
+62,Female,typical angina,150,244,0,having ST-T wave abnormality,154,1,1.4,flat,0,normal,0
+60,Male,typical angina,140,293,0,normal,170,0,1.2,flat,2,reversable defect,0
+57,Male,typical angina,152,274,0,having ST-T wave abnormality,88,1,1.2,flat,1,reversable defect,0
+57,Male,non-anginal pain,150,168,0,having ST-T wave abnormality,174,0,1.6,downsloping,0,normal,1
+47,Male,non-anginal pain,130,253,0,having ST-T wave abnormality,179,0,0.0,downsloping,0,normal,1
+52,Male,atypical angina,128,205,1,having ST-T wave abnormality,184,0,0.0,downsloping,0,normal,1
+53,Male,non-anginal pain,130,246,1,normal,173,0,0.0,downsloping,3,normal,1
+55,Male,typical angina,160,289,0,normal,145,1,0.8,flat,1,reversable defect,0
+51,Female,non-anginal pain,120,295,0,normal,157,0,0.6,downsloping,0,normal,1
+52,Male,typical angina,112,230,0,having ST-T wave abnormality,160,0,0.0,downsloping,1,normal,0
+63,Female,typical angina,150,407,0,normal,154,0,4.0,flat,3,reversable defect,0
+49,Female,atypical angina,134,271,0,having ST-T wave abnormality,162,0,0.0,flat,0,normal,1
+66,Female,typical angina,178,228,1,having ST-T wave abnormality,165,1,1.0,flat,2,reversable defect,0
+49,Female,atypical angina,134,271,0,having ST-T wave abnormality,162,0,0.0,flat,0,normal,1
+65,Female,typical angina,150,225,0,normal,114,0,1.0,flat,3,reversable defect,0
+69,Male,asymptomatic,160,234,1,normal,131,0,0.1,flat,1,normal,1
+47,Male,non-anginal pain,108,243,0,having ST-T wave abnormality,152,0,0.0,downsloping,0,normal,0
+39,Female,non-anginal pain,138,220,0,having ST-T wave abnormality,152,0,0.0,flat,0,normal,1
+43,Male,typical angina,150,247,0,having ST-T wave abnormality,171,0,1.5,downsloping,0,normal,1
+51,Male,typical angina,140,261,0,normal,186,1,0.0,downsloping,0,normal,1
+69,Male,non-anginal pain,140,254,0,normal,146,0,2.0,flat,3,reversable defect,0
+48,Male,non-anginal pain,124,255,1,having ST-T wave abnormality,175,0,0.0,downsloping,2,normal,1
+52,Male,asymptomatic,118,186,0,normal,190,0,0.0,flat,0,fixed defect,1
+43,Male,typical angina,110,211,0,having ST-T wave abnormality,161,0,0.0,downsloping,0,reversable defect,1
+67,Female,non-anginal pain,115,564,0,normal,160,0,1.6,flat,0,reversable defect,1
+38,Male,non-anginal pain,138,175,0,having ST-T wave abnormality,173,0,0.0,downsloping,4,normal,1
+44,Male,atypical angina,130,219,0,normal,188,0,0.0,downsloping,0,normal,1
+47,Male,typical angina,110,275,0,normal,118,1,1.0,flat,1,normal,0
+61,Male,non-anginal pain,150,243,1,having ST-T wave abnormality,137,1,1.0,flat,0,normal,1
+67,Male,typical angina,160,286,0,normal,108,1,1.5,flat,3,normal,0
+60,Female,asymptomatic,150,240,0,having ST-T wave abnormality,171,0,0.9,downsloping,0,normal,1
+64,Female,non-anginal pain,140,313,0,having ST-T wave abnormality,133,0,0.2,downsloping,0,reversable defect,1
+58,Female,typical angina,130,197,0,having ST-T wave abnormality,131,0,0.6,flat,0,normal,1
+41,Male,non-anginal pain,130,214,0,normal,168,0,2.0,flat,0,normal,1
+48,Male,atypical angina,110,229,0,having ST-T wave abnormality,168,0,1.0,upsloping,0,reversable defect,0
+57,Male,non-anginal pain,150,126,1,having ST-T wave abnormality,173,0,0.2,downsloping,1,reversable defect,1
+57,Male,typical angina,165,289,1,normal,124,0,1.0,flat,3,reversable defect,0
+57,Male,non-anginal pain,128,229,0,normal,150,0,0.4,flat,1,reversable defect,0
+39,Male,non-anginal pain,140,321,0,normal,182,0,0.0,downsloping,0,normal,1
+58,Male,typical angina,128,216,0,normal,131,1,2.2,flat,3,reversable defect,0
+51,Female,typical angina,130,305,0,having ST-T wave abnormality,142,1,1.2,flat,0,reversable defect,0
+63,Female,typical angina,150,407,0,normal,154,0,4.0,flat,3,reversable defect,0
+51,Male,typical angina,140,298,0,having ST-T wave abnormality,122,1,4.2,flat,3,reversable defect,0
+35,Male,atypical angina,122,192,0,having ST-T wave abnormality,174,0,0.0,downsloping,0,normal,1
+65,Male,typical angina,110,248,0,normal,158,0,0.6,downsloping,2,fixed defect,0
+62,Male,atypical angina,120,281,0,normal,103,0,1.4,flat,1,reversable defect,0
+41,Male,typical angina,110,172,0,normal,158,0,0.0,downsloping,0,reversable defect,0
+65,Male,typical angina,135,254,0,normal,127,0,2.8,flat,1,reversable defect,0
+54,Female,atypical angina,132,288,1,normal,159,1,0.0,downsloping,1,normal,1
+61,Male,non-anginal pain,150,243,1,having ST-T wave abnormality,137,1,1.0,flat,0,normal,1
+57,Female,typical angina,128,303,0,normal,159,0,0.0,downsloping,1,normal,1
+57,Male,non-anginal pain,150,168,0,having ST-T wave abnormality,174,0,1.6,downsloping,0,normal,1
+64,Male,non-anginal pain,125,309,0,having ST-T wave abnormality,131,1,1.8,flat,0,reversable defect,0
+55,Male,typical angina,132,353,0,having ST-T wave abnormality,132,1,1.2,flat,1,reversable defect,0
+51,Male,non-anginal pain,125,245,1,normal,166,0,2.4,flat,0,normal,1
+59,Male,typical angina,135,234,0,having ST-T wave abnormality,161,0,0.5,flat,0,reversable defect,1
+68,Male,non-anginal pain,180,274,1,normal,150,1,1.6,flat,0,reversable defect,0
+57,Male,atypical angina,154,232,0,normal,164,0,0.0,downsloping,1,normal,0
+54,Male,typical angina,140,239,0,having ST-T wave abnormality,160,0,1.2,downsloping,0,normal,1
+46,Female,non-anginal pain,142,177,0,normal,160,1,1.4,upsloping,0,normal,1
+71,Female,typical angina,112,149,0,having ST-T wave abnormality,125,0,1.6,flat,0,normal,1
+35,Female,typical angina,138,183,0,having ST-T wave abnormality,182,0,1.4,downsloping,0,normal,1
+46,Female,non-anginal pain,142,177,0,normal,160,1,1.4,upsloping,0,normal,1
+45,Female,atypical angina,130,234,0,normal,175,0,0.6,flat,0,normal,1
+47,Male,non-anginal pain,108,243,0,having ST-T wave abnormality,152,0,0.0,downsloping,0,normal,0
+44,Female,non-anginal pain,118,242,0,having ST-T wave abnormality,149,0,0.3,flat,1,normal,1
+61,Male,typical angina,120,260,0,having ST-T wave abnormality,140,1,3.6,flat,1,reversable defect,0
+41,Female,atypical angina,130,204,0,normal,172,0,1.4,downsloping,0,normal,1
+56,Female,typical angina,200,288,1,normal,133,1,4.0,upsloping,2,reversable defect,0
+55,Female,typical angina,180,327,0,showing probable or definite left ventricular hypertrophy,117,1,3.4,flat,0,normal,0
+54,Female,atypical angina,132,288,1,normal,159,1,0.0,downsloping,1,normal,1
+43,Male,typical angina,120,177,0,normal,120,1,2.5,flat,0,reversable defect,0
+44,Male,typical angina,112,290,0,normal,153,0,0.0,downsloping,1,normal,0
+54,Male,typical angina,110,206,0,normal,108,1,0.0,flat,1,normal,0
+44,Male,atypical angina,120,220,0,having ST-T wave abnormality,170,0,0.0,downsloping,0,normal,1
+49,Male,non-anginal pain,120,188,0,having ST-T wave abnormality,139,0,2.0,flat,3,reversable defect,0
+60,Male,typical angina,130,206,0,normal,132,1,2.4,flat,2,reversable defect,0
+41,Female,atypical angina,105,198,0,having ST-T wave abnormality,168,0,0.0,downsloping,1,normal,1
+49,Male,non-anginal pain,120,188,0,having ST-T wave abnormality,139,0,2.0,flat,3,reversable defect,0
+61,Male,typical angina,148,203,0,having ST-T wave abnormality,161,0,0.0,downsloping,1,reversable defect,0
+59,Male,typical angina,140,177,0,having ST-T wave abnormality,162,1,0.0,downsloping,1,reversable defect,0
+58,Male,atypical angina,125,220,0,having ST-T wave abnormality,144,0,0.4,flat,4,reversable defect,1
+67,Female,non-anginal pain,152,277,0,having ST-T wave abnormality,172,0,0.0,downsloping,1,normal,1
+61,Male,typical angina,148,203,0,having ST-T wave abnormality,161,0,0.0,downsloping,1,reversable defect,0
+58,Male,non-anginal pain,112,230,0,normal,165,0,2.5,flat,1,reversable defect,0
+51,Female,non-anginal pain,130,256,0,normal,149,0,0.5,downsloping,0,normal,1
+62,Female,typical angina,160,164,0,normal,145,0,6.2,upsloping,3,reversable defect,0
+62,Female,typical angina,124,209,0,having ST-T wave abnormality,163,0,0.0,downsloping,0,normal,1
+59,Male,asymptomatic,178,270,0,normal,145,0,4.2,upsloping,0,reversable defect,1
+69,Male,asymptomatic,160,234,1,normal,131,0,0.1,flat,1,normal,1
+60,Female,typical angina,150,258,0,normal,157,0,2.6,flat,2,reversable defect,0
+65,Female,non-anginal pain,155,269,0,having ST-T wave abnormality,148,0,0.8,downsloping,0,normal,1
+63,Female,typical angina,124,197,0,having ST-T wave abnormality,136,1,0.0,flat,0,normal,0
+53,Female,typical angina,138,234,0,normal,160,0,0.0,downsloping,0,normal,1
+54,Female,non-anginal pain,108,267,0,normal,167,0,0.0,downsloping,0,normal,1
+76,Female,non-anginal pain,140,197,0,showing probable or definite left ventricular hypertrophy,116,0,1.1,flat,0,normal,1
+50,Female,non-anginal pain,120,219,0,having ST-T wave abnormality,158,0,1.6,flat,0,normal,1
+52,Male,atypical angina,120,325,0,having ST-T wave abnormality,172,0,0.2,downsloping,0,normal,1
+46,Male,typical angina,120,249,0,normal,144,0,0.8,downsloping,0,reversable defect,0
+64,Male,asymptomatic,170,227,0,normal,155,0,0.6,flat,0,reversable defect,1
+58,Male,typical angina,128,259,0,normal,130,1,3.0,flat,2,reversable defect,0
+44,Male,non-anginal pain,140,235,0,normal,180,0,0.0,downsloping,0,normal,1
+62,Female,typical angina,140,394,0,normal,157,0,1.2,flat,0,normal,1
+59,Male,asymptomatic,134,204,0,having ST-T wave abnormality,162,0,0.8,downsloping,2,normal,0
+54,Male,non-anginal pain,125,273,0,normal,152,0,0.5,upsloping,1,normal,1
+48,Male,atypical angina,110,229,0,having ST-T wave abnormality,168,0,1.0,upsloping,0,reversable defect,0
+70,Male,typical angina,130,322,0,normal,109,0,2.4,flat,3,normal,0
+67,Female,typical angina,106,223,0,having ST-T wave abnormality,142,0,0.3,downsloping,2,normal,1
+51,Female,non-anginal pain,120,295,0,normal,157,0,0.6,downsloping,0,normal,1
+68,Male,non-anginal pain,118,277,0,having ST-T wave abnormality,151,0,1.0,downsloping,1,reversable defect,1
+69,Male,non-anginal pain,140,254,0,normal,146,0,2.0,flat,3,reversable defect,0
+54,Male,typical angina,122,286,0,normal,116,1,3.2,flat,2,normal,0
+43,Female,typical angina,132,341,1,normal,136,1,3.0,flat,0,reversable defect,0
+53,Male,non-anginal pain,130,197,1,normal,152,0,1.2,upsloping,0,normal,1
+58,Male,typical angina,100,234,0,having ST-T wave abnormality,156,0,0.1,downsloping,1,reversable defect,0
+67,Male,typical angina,125,254,1,having ST-T wave abnormality,163,0,0.2,flat,2,reversable defect,0
+59,Male,typical angina,140,177,0,having ST-T wave abnormality,162,1,0.0,downsloping,1,reversable defect,0
+48,Male,typical angina,122,222,0,normal,186,0,0.0,downsloping,0,normal,1
+39,Female,non-anginal pain,94,199,0,having ST-T wave abnormality,179,0,0.0,downsloping,0,normal,1
+67,Male,typical angina,120,237,0,having ST-T wave abnormality,71,0,1.0,flat,0,normal,0
+58,Female,typical angina,130,197,0,having ST-T wave abnormality,131,0,0.6,flat,0,normal,1
+65,Female,non-anginal pain,155,269,0,having ST-T wave abnormality,148,0,0.8,downsloping,0,normal,1
+42,Female,non-anginal pain,120,209,0,having ST-T wave abnormality,173,0,0.0,flat,0,normal,1
+44,Male,typical angina,112,290,0,normal,153,0,0.0,downsloping,1,normal,0
+56,Male,typical angina,132,184,0,normal,105,1,2.1,flat,1,fixed defect,0
+53,Female,typical angina,138,234,0,normal,160,0,0.0,downsloping,0,normal,1
+50,Female,typical angina,110,254,0,normal,159,0,0.0,downsloping,0,normal,1
+41,Male,non-anginal pain,130,214,0,normal,168,0,2.0,flat,0,normal,1
+54,Female,non-anginal pain,160,201,0,having ST-T wave abnormality,163,0,0.0,downsloping,1,normal,1
+42,Male,non-anginal pain,120,240,1,having ST-T wave abnormality,194,0,0.8,upsloping,0,reversable defect,1
+54,Female,non-anginal pain,135,304,1,having ST-T wave abnormality,170,0,0.0,downsloping,0,normal,1
+60,Male,typical angina,145,282,0,normal,142,1,2.8,flat,2,reversable defect,0
+34,Male,asymptomatic,118,182,0,normal,174,0,0.0,downsloping,0,normal,1
+44,Male,typical angina,112,290,0,normal,153,0,0.0,downsloping,1,normal,0
+60,Male,typical angina,125,258,0,normal,141,1,2.8,flat,1,reversable defect,0
+43,Male,typical angina,150,247,0,having ST-T wave abnormality,171,0,1.5,downsloping,0,normal,1
+52,Male,asymptomatic,152,298,1,having ST-T wave abnormality,178,0,1.2,flat,0,reversable defect,1
+70,Male,typical angina,130,322,0,normal,109,0,2.4,flat,3,normal,0
+62,Female,typical angina,140,394,0,normal,157,0,1.2,flat,0,normal,1
+58,Male,typical angina,146,218,0,having ST-T wave abnormality,105,0,2.0,flat,1,reversable defect,0
+46,Male,atypical angina,101,197,1,having ST-T wave abnormality,156,0,0.0,downsloping,0,reversable defect,1
+44,Male,non-anginal pain,140,235,0,normal,180,0,0.0,downsloping,0,normal,1
+55,Male,atypical angina,130,262,0,having ST-T wave abnormality,155,0,0.0,downsloping,0,normal,1
+43,Male,typical angina,120,177,0,normal,120,1,2.5,flat,0,reversable defect,0
+55,Male,typical angina,132,353,0,having ST-T wave abnormality,132,1,1.2,flat,1,reversable defect,0
+40,Male,asymptomatic,140,199,0,having ST-T wave abnormality,178,1,1.4,downsloping,0,reversable defect,1
+64,Male,non-anginal pain,125,309,0,having ST-T wave abnormality,131,1,1.8,flat,0,reversable defect,0
+59,Male,typical angina,164,176,1,normal,90,0,1.0,flat,2,fixed defect,0
+61,Female,typical angina,145,307,0,normal,146,1,1.0,flat,0,reversable defect,0
+54,Male,typical angina,122,286,0,normal,116,1,3.2,flat,2,normal,0
+74,Female,atypical angina,120,269,0,normal,121,1,0.2,downsloping,1,normal,1
+63,Female,typical angina,108,269,0,having ST-T wave abnormality,169,1,1.8,flat,2,normal,0
+70,Male,non-anginal pain,160,269,0,having ST-T wave abnormality,112,1,2.9,flat,1,reversable defect,0
+63,Female,typical angina,108,269,0,having ST-T wave abnormality,169,1,1.8,flat,2,normal,0
+64,Male,typical angina,145,212,0,normal,132,0,2.0,flat,2,fixed defect,0
+61,Male,typical angina,148,203,0,having ST-T wave abnormality,161,0,0.0,downsloping,1,reversable defect,0
+59,Male,atypical angina,140,221,0,having ST-T wave abnormality,164,1,0.0,downsloping,0,normal,1
+38,Male,non-anginal pain,138,175,0,having ST-T wave abnormality,173,0,0.0,downsloping,4,normal,1
+58,Male,atypical angina,120,284,0,normal,160,0,1.8,flat,0,normal,0
+63,Female,atypical angina,140,195,0,having ST-T wave abnormality,179,0,0.0,downsloping,2,normal,1
+62,Female,non-anginal pain,130,263,0,having ST-T wave abnormality,97,0,1.2,flat,1,reversable defect,0
+46,Male,typical angina,140,311,0,having ST-T wave abnormality,120,1,1.8,flat,2,reversable defect,0
+58,Female,non-anginal pain,120,340,0,having ST-T wave abnormality,172,0,0.0,downsloping,0,normal,1
+63,Female,atypical angina,140,195,0,having ST-T wave abnormality,179,0,0.0,downsloping,2,normal,1
+47,Male,non-anginal pain,130,253,0,having ST-T wave abnormality,179,0,0.0,downsloping,0,normal,1
+71,Female,non-anginal pain,110,265,1,normal,130,0,0.0,downsloping,1,normal,1
+66,Male,typical angina,112,212,0,normal,132,1,0.1,downsloping,1,normal,0
+42,Male,typical angina,136,315,0,having ST-T wave abnormality,125,1,1.8,flat,0,fixed defect,0
+64,Male,typical angina,145,212,0,normal,132,0,2.0,flat,2,fixed defect,0
+55,Female,typical angina,180,327,0,showing probable or definite left ventricular hypertrophy,117,1,3.4,flat,0,normal,0
+43,Female,typical angina,132,341,1,normal,136,1,3.0,flat,0,reversable defect,0
+55,Female,typical angina,128,205,0,showing probable or definite left ventricular hypertrophy,130,1,2.0,flat,1,reversable defect,0
+58,Female,typical angina,170,225,1,normal,146,1,2.8,flat,2,fixed defect,0
+55,Male,typical angina,140,217,0,having ST-T wave abnormality,111,1,5.6,upsloping,0,reversable defect,0
+51,Female,typical angina,130,305,0,having ST-T wave abnormality,142,1,1.2,flat,0,reversable defect,0
+50,Female,non-anginal pain,120,219,0,having ST-T wave abnormality,158,0,1.6,flat,0,normal,1
+43,Male,typical angina,115,303,0,having ST-T wave abnormality,181,0,1.2,flat,0,normal,1
+41,Female,atypical angina,126,306,0,having ST-T wave abnormality,163,0,0.0,downsloping,0,normal,1
+49,Male,atypical angina,130,266,0,having ST-T wave abnormality,171,0,0.6,downsloping,0,normal,1
+65,Male,typical angina,110,248,0,normal,158,0,0.6,downsloping,2,fixed defect,0
+57,Male,typical angina,152,274,0,having ST-T wave abnormality,88,1,1.2,flat,1,reversable defect,0
+48,Male,typical angina,130,256,1,normal,150,1,0.0,downsloping,2,reversable defect,0
+62,Female,typical angina,138,294,1,having ST-T wave abnormality,106,0,1.9,flat,3,normal,0
+61,Male,asymptomatic,134,234,0,having ST-T wave abnormality,145,0,2.6,flat,2,normal,0
+59,Male,asymptomatic,178,270,0,normal,145,0,4.2,upsloping,0,reversable defect,1
+69,Male,non-anginal pain,140,254,0,normal,146,0,2.0,flat,3,reversable defect,0
+58,Male,non-anginal pain,132,224,0,normal,173,0,3.2,downsloping,2,reversable defect,0
+38,Male,asymptomatic,120,231,0,having ST-T wave abnormality,182,1,3.8,flat,0,reversable defect,0
+69,Female,asymptomatic,140,239,0,having ST-T wave abnormality,151,0,1.8,downsloping,2,normal,1
+65,Male,asymptomatic,138,282,1,normal,174,0,1.4,flat,1,normal,0
+45,Male,asymptomatic,110,264,0,having ST-T wave abnormality,132,0,1.2,flat,0,reversable defect,0
+49,Male,atypical angina,130,266,0,having ST-T wave abnormality,171,0,0.6,downsloping,0,normal,1
+45,Female,atypical angina,130,234,0,normal,175,0,0.6,flat,0,normal,1
+61,Male,typical angina,138,166,0,normal,125,1,3.6,flat,1,normal,0
+52,Male,typical angina,125,212,0,having ST-T wave abnormality,168,0,1.0,downsloping,2,reversable defect,0
+53,Female,typical angina,130,264,0,normal,143,0,0.4,flat,0,normal,1
+59,Female,typical angina,174,249,0,having ST-T wave abnormality,143,1,0.0,flat,0,normal,0
+58,Female,non-anginal pain,120,340,0,having ST-T wave abnormality,172,0,0.0,downsloping,0,normal,1
+65,Male,asymptomatic,138,282,1,normal,174,0,1.4,flat,1,normal,0
+58,Female,typical angina,130,197,0,having ST-T wave abnormality,131,0,0.6,flat,0,normal,1
+46,Female,typical angina,138,243,0,normal,152,1,0.0,flat,0,normal,1
+56,Female,typical angina,134,409,0,normal,150,1,1.9,flat,2,reversable defect,0
+64,Male,typical angina,128,263,0,having ST-T wave abnormality,105,1,0.2,flat,1,reversable defect,1
+65,Male,typical angina,120,177,0,having ST-T wave abnormality,140,0,0.4,downsloping,0,reversable defect,1
+44,Male,non-anginal pain,120,226,0,having ST-T wave abnormality,169,0,0.0,downsloping,0,normal,1
+50,Male,typical angina,150,243,0,normal,128,0,2.6,flat,0,reversable defect,0
+47,Male,non-anginal pain,108,243,0,having ST-T wave abnormality,152,0,0.0,downsloping,0,normal,0
+64,Female,typical angina,130,303,0,having ST-T wave abnormality,122,0,2.0,flat,2,normal,1
+71,Female,typical angina,112,149,0,having ST-T wave abnormality,125,0,1.6,flat,0,normal,1
+45,Female,atypical angina,130,234,0,normal,175,0,0.6,flat,0,normal,1
+62,Male,typical angina,120,267,0,having ST-T wave abnormality,99,1,1.8,flat,2,reversable defect,0
+41,Male,atypical angina,120,157,0,having ST-T wave abnormality,182,0,0.0,downsloping,0,normal,1
+66,Female,asymptomatic,150,226,0,having ST-T wave abnormality,114,0,2.6,upsloping,0,normal,1
+56,Male,typical angina,130,283,1,normal,103,1,1.6,upsloping,0,reversable defect,0
+41,Female,atypical angina,126,306,0,having ST-T wave abnormality,163,0,0.0,downsloping,0,normal,1
+41,Male,atypical angina,110,235,0,having ST-T wave abnormality,153,0,0.0,downsloping,0,normal,1
+57,Female,atypical angina,130,236,0,normal,174,0,0.0,flat,1,normal,0
+39,Female,non-anginal pain,138,220,0,having ST-T wave abnormality,152,0,0.0,flat,0,normal,1
+64,Male,non-anginal pain,125,309,0,having ST-T wave abnormality,131,1,1.8,flat,0,reversable defect,0
+59,Male,typical angina,138,271,0,normal,182,0,0.0,downsloping,0,normal,1
+61,Male,typical angina,138,166,0,normal,125,1,3.6,flat,1,normal,0
+58,Male,typical angina,114,318,0,showing probable or definite left ventricular hypertrophy,140,0,4.4,upsloping,3,fixed defect,0
+47,Male,typical angina,112,204,0,having ST-T wave abnormality,143,0,0.1,downsloping,0,normal,1
+58,Female,typical angina,100,248,0,normal,122,0,1.0,flat,0,normal,1
+66,Female,asymptomatic,150,226,0,having ST-T wave abnormality,114,0,2.6,upsloping,0,normal,1
+65,Female,non-anginal pain,140,417,1,normal,157,0,0.8,downsloping,1,normal,1
+35,Male,atypical angina,122,192,0,having ST-T wave abnormality,174,0,0.0,downsloping,0,normal,1
+57,Male,atypical angina,124,261,0,having ST-T wave abnormality,141,0,0.3,downsloping,0,reversable defect,0
+29,Male,atypical angina,130,204,0,normal,202,0,0.0,downsloping,0,normal,1
+66,Male,atypical angina,160,246,0,having ST-T wave abnormality,120,1,0.0,flat,3,fixed defect,0
+61,Female,typical angina,130,330,0,normal,169,0,0.0,downsloping,0,normal,0
+52,Male,typical angina,125,212,0,having ST-T wave abnormality,168,0,1.0,downsloping,2,reversable defect,0
+68,Male,non-anginal pain,118,277,0,having ST-T wave abnormality,151,0,1.0,downsloping,1,reversable defect,1
+54,Male,non-anginal pain,120,258,0,normal,147,0,0.4,flat,0,reversable defect,1
+63,Male,typical angina,130,330,1,normal,132,1,1.8,downsloping,3,reversable defect,0
+58,Male,typical angina,100,234,0,having ST-T wave abnormality,156,0,0.1,downsloping,1,reversable defect,0
+60,Male,typical angina,130,253,0,having ST-T wave abnormality,144,1,1.4,downsloping,1,reversable defect,0
+63,Male,typical angina,130,254,0,normal,147,0,1.4,flat,1,reversable defect,0
+41,Female,non-anginal pain,112,268,0,normal,172,1,0.0,downsloping,0,normal,1
+68,Male,non-anginal pain,180,274,1,normal,150,1,1.6,flat,0,reversable defect,0
+42,Male,atypical angina,120,295,0,having ST-T wave abnormality,162,0,0.0,downsloping,0,normal,1
+59,Male,typical angina,170,326,0,normal,140,1,3.4,upsloping,0,reversable defect,0
+59,Male,typical angina,164,176,1,normal,90,0,1.0,flat,2,fixed defect,0
+43,Male,typical angina,120,177,0,normal,120,1,2.5,flat,0,reversable defect,0
+60,Male,non-anginal pain,140,185,0,normal,155,0,3.0,flat,0,normal,0
+63,Female,typical angina,150,407,0,normal,154,0,4.0,flat,3,reversable defect,0
+52,Male,typical angina,128,204,1,having ST-T wave abnormality,156,1,1.0,flat,0,error,0
+58,Male,typical angina,125,300,0,normal,171,0,0.0,downsloping,2,reversable defect,0
+56,Female,typical angina,200,288,1,normal,133,1,4.0,upsloping,2,reversable defect,0
+54,Female,non-anginal pain,135,304,1,having ST-T wave abnormality,170,0,0.0,downsloping,0,normal,1
+58,Male,non-anginal pain,105,240,0,normal,154,1,0.6,flat,0,reversable defect,1
+55,Female,atypical angina,135,250,0,normal,161,0,1.4,flat,0,normal,1
+53,Male,typical angina,140,203,1,normal,155,1,3.1,upsloping,0,reversable defect,0
+63,Female,atypical angina,140,195,0,having ST-T wave abnormality,179,0,0.0,downsloping,2,normal,1
+39,Male,typical angina,118,219,0,having ST-T wave abnormality,140,0,1.2,flat,0,reversable defect,0
+35,Male,typical angina,126,282,0,normal,156,1,0.0,downsloping,0,reversable defect,0
+50,Female,non-anginal pain,120,219,0,having ST-T wave abnormality,158,0,1.6,flat,0,normal,1
+67,Male,non-anginal pain,152,212,0,normal,150,0,0.8,flat,0,reversable defect,0
+66,Male,typical angina,112,212,0,normal,132,1,0.1,downsloping,1,normal,0
+35,Male,typical angina,126,282,0,normal,156,1,0.0,downsloping,0,reversable defect,0
+41,Male,non-anginal pain,130,214,0,normal,168,0,2.0,flat,0,normal,1
+35,Male,typical angina,120,198,0,having ST-T wave abnormality,130,1,1.6,flat,0,reversable defect,0
+71,Female,atypical angina,160,302,0,having ST-T wave abnormality,162,0,0.4,downsloping,2,normal,1
+57,Male,typical angina,110,201,0,having ST-T wave abnormality,126,1,1.5,flat,0,fixed defect,1
+51,Male,non-anginal pain,94,227,0,having ST-T wave abnormality,154,1,0.0,downsloping,1,reversable defect,1
+58,Male,typical angina,128,216,0,normal,131,1,2.2,flat,3,reversable defect,0
+57,Male,non-anginal pain,128,229,0,normal,150,0,0.4,flat,1,reversable defect,0
+56,Female,atypical angina,140,294,0,normal,153,0,1.3,flat,0,normal,1
+60,Female,non-anginal pain,120,178,1,having ST-T wave abnormality,96,0,0.0,downsloping,0,normal,1
+45,Male,asymptomatic,110,264,0,having ST-T wave abnormality,132,0,1.2,flat,0,reversable defect,0
+56,Male,atypical angina,130,221,0,normal,163,0,0.0,downsloping,0,reversable defect,1
+35,Male,typical angina,120,198,0,having ST-T wave abnormality,130,1,1.6,flat,0,reversable defect,0
+45,Female,atypical angina,112,160,0,having ST-T wave abnormality,138,0,0.0,flat,0,normal,1
+66,Female,asymptomatic,150,226,0,having ST-T wave abnormality,114,0,2.6,upsloping,0,normal,1
+51,Male,asymptomatic,125,213,0,normal,125,1,1.4,downsloping,1,normal,1
+70,Male,atypical angina,156,245,0,normal,143,0,0.0,downsloping,0,normal,1
+55,Female,typical angina,128,205,0,showing probable or definite left ventricular hypertrophy,130,1,2.0,flat,1,reversable defect,0
+56,Male,non-anginal pain,130,256,1,normal,142,1,0.6,flat,1,fixed defect,0
+55,Female,atypical angina,135,250,0,normal,161,0,1.4,flat,0,normal,1
+52,Male,typical angina,108,233,1,having ST-T wave abnormality,147,0,0.1,downsloping,3,reversable defect,1
+64,Male,non-anginal pain,140,335,0,having ST-T wave abnormality,158,0,0.0,downsloping,0,normal,0
+45,Male,typical angina,115,260,0,normal,185,0,0.0,downsloping,0,normal,1
+67,Female,non-anginal pain,152,277,0,having ST-T wave abnormality,172,0,0.0,downsloping,1,normal,1
+68,Female,non-anginal pain,120,211,0,normal,115,0,1.5,flat,0,normal,1
+74,Female,atypical angina,120,269,0,normal,121,1,0.2,downsloping,1,normal,1
+60,Female,typical angina,150,258,0,normal,157,0,2.6,flat,2,reversable defect,0
+48,Male,typical angina,124,274,0,normal,166,0,0.5,flat,0,reversable defect,0
+56,Male,atypical angina,130,221,0,normal,163,0,0.0,downsloping,0,reversable defect,1
+46,Male,typical angina,140,311,0,having ST-T wave abnormality,120,1,1.8,flat,2,reversable defect,0
+55,Female,atypical angina,135,250,0,normal,161,0,1.4,flat,0,normal,1
+44,Male,atypical angina,120,220,0,having ST-T wave abnormality,170,0,0.0,downsloping,0,normal,1
+52,Male,typical angina,112,230,0,having ST-T wave abnormality,160,0,0.0,downsloping,1,normal,0
+51,Male,non-anginal pain,94,227,0,having ST-T wave abnormality,154,1,0.0,downsloping,1,reversable defect,1
+44,Female,non-anginal pain,108,141,0,having ST-T wave abnormality,175,0,0.6,flat,0,normal,1
+52,Male,typical angina,128,204,1,having ST-T wave abnormality,156,1,1.0,flat,0,error,0
+50,Male,non-anginal pain,129,196,0,having ST-T wave abnormality,163,0,0.0,downsloping,0,normal,1
+59,Male,typical angina,110,239,0,normal,142,1,1.2,flat,1,reversable defect,0
+67,Male,typical angina,120,229,0,normal,129,1,2.6,flat,2,reversable defect,0
+58,Male,typical angina,125,300,0,normal,171,0,0.0,downsloping,2,reversable defect,0
+52,Male,typical angina,128,255,0,having ST-T wave abnormality,161,1,0.0,downsloping,1,reversable defect,0
+44,Male,non-anginal pain,140,235,0,normal,180,0,0.0,downsloping,0,normal,1
+41,Female,non-anginal pain,112,268,0,normal,172,1,0.0,downsloping,0,normal,1
+63,Male,typical angina,130,330,1,normal,132,1,1.8,downsloping,3,reversable defect,0
+58,Male,atypical angina,125,220,0,having ST-T wave abnormality,144,0,0.4,flat,4,reversable defect,1
+60,Female,non-anginal pain,102,318,0,having ST-T wave abnormality,160,0,0.0,downsloping,1,normal,1
+51,Male,non-anginal pain,100,222,0,having ST-T wave abnormality,143,1,1.2,flat,0,normal,1
+64,Male,non-anginal pain,140,335,0,having ST-T wave abnormality,158,0,0.0,downsloping,0,normal,0
+60,Male,typical angina,117,230,1,having ST-T wave abnormality,160,1,1.4,downsloping,2,reversable defect,0
+44,Male,non-anginal pain,120,226,0,having ST-T wave abnormality,169,0,0.0,downsloping,0,normal,1
+58,Male,atypical angina,125,220,0,having ST-T wave abnormality,144,0,0.4,flat,4,reversable defect,1
+55,Male,atypical angina,130,262,0,having ST-T wave abnormality,155,0,0.0,downsloping,0,normal,1
+65,Female,non-anginal pain,160,360,0,normal,151,0,0.8,downsloping,0,normal,1
+48,Male,atypical angina,130,245,0,normal,180,0,0.2,flat,0,normal,1
+65,Male,typical angina,120,177,0,having ST-T wave abnormality,140,0,0.4,downsloping,0,reversable defect,1
+51,Female,non-anginal pain,130,256,0,normal,149,0,0.5,downsloping,0,normal,1
+48,Male,non-anginal pain,124,255,1,having ST-T wave abnormality,175,0,0.0,downsloping,2,normal,1
+64,Male,typical angina,120,246,0,normal,96,1,2.2,upsloping,1,normal,0
+66,Male,typical angina,160,228,0,normal,138,0,2.3,downsloping,0,fixed defect,1
+46,Female,atypical angina,105,204,0,having ST-T wave abnormality,172,0,0.0,downsloping,0,normal,1
+61,Female,typical angina,130,330,0,normal,169,0,0.0,downsloping,0,normal,0
+57,Male,typical angina,150,276,0,normal,112,1,0.6,flat,1,fixed defect,0
+49,Female,typical angina,130,269,0,having ST-T wave abnormality,163,0,0.0,downsloping,0,normal,1
+56,Male,atypical angina,130,221,0,normal,163,0,0.0,downsloping,0,reversable defect,1
+58,Female,asymptomatic,150,283,1,normal,162,0,1.0,downsloping,0,normal,1
+63,Male,typical angina,140,187,0,normal,144,1,4.0,downsloping,2,reversable defect,0
+57,Male,typical angina,110,335,0,having ST-T wave abnormality,143,1,3.0,flat,1,reversable defect,0
+57,Male,typical angina,110,335,0,having ST-T wave abnormality,143,1,3.0,flat,1,reversable defect,0
+68,Male,typical angina,144,193,1,having ST-T wave abnormality,141,0,3.4,flat,2,reversable defect,0
+46,Male,atypical angina,101,197,1,having ST-T wave abnormality,156,0,0.0,downsloping,0,reversable defect,1
+71,Female,non-anginal pain,110,265,1,normal,130,0,0.0,downsloping,1,normal,1
+41,Male,atypical angina,135,203,0,having ST-T wave abnormality,132,0,0.0,flat,0,fixed defect,1
+45,Female,typical angina,138,236,0,normal,152,1,0.2,flat,0,normal,1
+62,Female,typical angina,150,244,0,having ST-T wave abnormality,154,1,1.4,flat,0,normal,0
+65,Female,typical angina,150,225,0,normal,114,0,1.0,flat,3,reversable defect,0
+48,Female,non-anginal pain,130,275,0,having ST-T wave abnormality,139,0,0.2,downsloping,0,normal,1
+51,Male,non-anginal pain,100,222,0,having ST-T wave abnormality,143,1,1.2,flat,0,normal,1
+61,Female,typical angina,145,307,0,normal,146,1,1.0,flat,0,reversable defect,0
+53,Male,typical angina,123,282,0,having ST-T wave abnormality,95,1,2.0,flat,2,reversable defect,0
+59,Male,asymptomatic,134,204,0,having ST-T wave abnormality,162,0,0.8,downsloping,2,normal,0
+34,Female,atypical angina,118,210,0,having ST-T wave abnormality,192,0,0.7,downsloping,0,normal,1
+44,Male,typical angina,120,169,0,having ST-T wave abnormality,144,1,2.8,upsloping,0,fixed defect,0
+58,Male,typical angina,146,218,0,having ST-T wave abnormality,105,0,2.0,flat,1,reversable defect,0
+64,Female,typical angina,130,303,0,having ST-T wave abnormality,122,0,2.0,flat,2,normal,1
+56,Male,atypical angina,120,240,0,having ST-T wave abnormality,169,0,0.0,upsloping,0,normal,1
+54,Male,non-anginal pain,150,232,0,normal,165,0,1.6,downsloping,0,reversable defect,1
+55,Male,typical angina,160,289,0,normal,145,1,0.8,flat,1,reversable defect,0
+67,Male,typical angina,125,254,1,having ST-T wave abnormality,163,0,0.2,flat,2,reversable defect,0
+51,Male,typical angina,140,298,0,having ST-T wave abnormality,122,1,4.2,flat,3,reversable defect,0
+62,Female,typical angina,138,294,1,having ST-T wave abnormality,106,0,1.9,flat,3,normal,0
+62,Male,atypical angina,120,281,0,normal,103,0,1.4,flat,1,reversable defect,0
+54,Male,typical angina,110,239,0,having ST-T wave abnormality,126,1,2.8,flat,1,reversable defect,0
+54,Male,typical angina,110,239,0,having ST-T wave abnormality,126,1,2.8,flat,1,reversable defect,0
+68,Male,typical angina,144,193,1,having ST-T wave abnormality,141,0,3.4,flat,2,reversable defect,0
+60,Female,non-anginal pain,120,178,1,having ST-T wave abnormality,96,0,0.0,downsloping,0,normal,1
+61,Male,asymptomatic,134,234,0,having ST-T wave abnormality,145,0,2.6,flat,2,normal,0
+62,Male,atypical angina,128,208,1,normal,140,0,0.0,downsloping,0,normal,1
+41,Male,atypical angina,135,203,0,having ST-T wave abnormality,132,0,0.0,flat,0,fixed defect,1
+65,Female,typical angina,150,225,0,normal,114,0,1.0,flat,3,reversable defect,0
+59,Male,asymptomatic,170,288,0,normal,159,0,0.2,flat,0,reversable defect,0
+43,Male,typical angina,115,303,0,having ST-T wave abnormality,181,0,1.2,flat,0,normal,1
+67,Male,typical angina,120,229,0,normal,129,1,2.6,flat,2,reversable defect,0
+63,Male,asymptomatic,145,233,1,normal,150,0,2.3,upsloping,0,fixed defect,1
+63,Female,typical angina,124,197,0,having ST-T wave abnormality,136,1,0.0,flat,0,normal,0
+52,Male,typical angina,112,230,0,having ST-T wave abnormality,160,0,0.0,downsloping,1,normal,0
+58,Female,typical angina,130,197,0,having ST-T wave abnormality,131,0,0.6,flat,0,normal,1
+53,Male,typical angina,142,226,0,normal,111,1,0.0,downsloping,0,reversable defect,1
+57,Male,typical angina,150,276,0,normal,112,1,0.6,flat,1,fixed defect,0
+44,Male,non-anginal pain,130,233,0,having ST-T wave abnormality,179,1,0.4,downsloping,0,normal,1
+51,Male,non-anginal pain,94,227,0,having ST-T wave abnormality,154,1,0.0,downsloping,1,reversable defect,1
+54,Female,non-anginal pain,110,214,0,having ST-T wave abnormality,158,0,1.6,flat,0,normal,1
+40,Male,typical angina,110,167,0,normal,114,1,2.0,flat,0,reversable defect,0
+57,Male,atypical angina,124,261,0,having ST-T wave abnormality,141,0,0.3,downsloping,0,reversable defect,0
+62,Female,typical angina,140,268,0,normal,160,0,3.6,upsloping,2,normal,0
+53,Male,typical angina,140,203,1,normal,155,1,3.1,upsloping,0,reversable defect,0
+62,Male,atypical angina,128,208,1,normal,140,0,0.0,downsloping,0,normal,1
+58,Male,non-anginal pain,105,240,0,normal,154,1,0.6,flat,0,reversable defect,1
+70,Male,atypical angina,156,245,0,normal,143,0,0.0,downsloping,0,normal,1
+45,Male,typical angina,115,260,0,normal,185,0,0.0,downsloping,0,normal,1
+42,Male,asymptomatic,148,244,0,normal,178,0,0.8,downsloping,2,normal,1
+58,Female,typical angina,170,225,1,normal,146,1,2.8,flat,2,fixed defect,0
+61,Male,typical angina,140,207,0,normal,138,1,1.9,downsloping,1,reversable defect,0
+62,Female,typical angina,140,268,0,normal,160,0,3.6,upsloping,2,normal,0
+60,Male,typical angina,130,253,0,having ST-T wave abnormality,144,1,1.4,downsloping,1,reversable defect,0
+54,Male,typical angina,140,239,0,having ST-T wave abnormality,160,0,1.2,downsloping,0,normal,1
+61,Male,typical angina,138,166,0,normal,125,1,3.6,flat,1,normal,0
+63,Female,non-anginal pain,135,252,0,normal,172,0,0.0,downsloping,0,normal,1
+42,Male,non-anginal pain,130,180,0,having ST-T wave abnormality,150,0,0.0,downsloping,0,normal,1
+57,Male,non-anginal pain,128,229,0,normal,150,0,0.4,flat,1,reversable defect,0
+44,Male,non-anginal pain,130,233,0,having ST-T wave abnormality,179,1,0.4,downsloping,0,normal,1
+54,Male,typical angina,124,266,0,normal,109,1,2.2,flat,1,reversable defect,0
+51,Male,non-anginal pain,100,222,0,having ST-T wave abnormality,143,1,1.2,flat,0,normal,1
+58,Male,atypical angina,125,220,0,having ST-T wave abnormality,144,0,0.4,flat,4,reversable defect,1
+68,Male,non-anginal pain,118,277,0,having ST-T wave abnormality,151,0,1.0,downsloping,1,reversable defect,1
+55,Male,typical angina,140,217,0,having ST-T wave abnormality,111,1,5.6,upsloping,0,reversable defect,0
+42,Male,typical angina,136,315,0,having ST-T wave abnormality,125,1,1.8,flat,0,fixed defect,0
+49,Male,non-anginal pain,118,149,0,normal,126,0,0.8,downsloping,3,normal,0
+53,Female,typical angina,138,234,0,normal,160,0,0.0,downsloping,0,normal,1
+52,Male,non-anginal pain,172,199,1,having ST-T wave abnormality,162,0,0.5,downsloping,0,reversable defect,1
+51,Male,asymptomatic,125,213,0,normal,125,1,1.4,downsloping,1,normal,1
+51,Male,typical angina,140,261,0,normal,186,1,0.0,downsloping,0,normal,1
+70,Male,typical angina,145,174,0,having ST-T wave abnormality,125,1,2.6,upsloping,0,reversable defect,0
+35,Female,typical angina,138,183,0,having ST-T wave abnormality,182,0,1.4,downsloping,0,normal,1
+58,Male,non-anginal pain,112,230,0,normal,165,0,2.5,flat,1,reversable defect,0
+59,Male,asymptomatic,160,273,0,normal,125,0,0.0,downsloping,0,normal,0
+60,Male,typical angina,140,293,0,normal,170,0,1.2,flat,2,reversable defect,0
+56,Male,typical angina,132,184,0,normal,105,1,2.1,flat,1,fixed defect,0
+35,Female,typical angina,138,183,0,having ST-T wave abnormality,182,0,1.4,downsloping,0,normal,1
+61,Male,typical angina,138,166,0,normal,125,1,3.6,flat,1,normal,0
+58,Female,asymptomatic,150,283,1,normal,162,0,1.0,downsloping,0,normal,1
+52,Male,typical angina,128,255,0,having ST-T wave abnormality,161,1,0.0,downsloping,1,reversable defect,0
+58,Male,atypical angina,120,284,0,normal,160,0,1.8,flat,0,normal,0
+37,Male,non-anginal pain,130,250,0,having ST-T wave abnormality,187,0,3.5,upsloping,0,normal,1
+52,Male,typical angina,128,255,0,having ST-T wave abnormality,161,1,0.0,downsloping,1,reversable defect,0
+67,Male,typical angina,120,229,0,normal,129,1,2.6,flat,2,reversable defect,0
+65,Male,asymptomatic,138,282,1,normal,174,0,1.4,flat,1,normal,0
+46,Male,atypical angina,101,197,1,having ST-T wave abnormality,156,0,0.0,downsloping,0,reversable defect,1
+68,Female,non-anginal pain,120,211,0,normal,115,0,1.5,flat,0,normal,1
+43,Male,typical angina,115,303,0,having ST-T wave abnormality,181,0,1.2,flat,0,normal,1
+68,Female,non-anginal pain,120,211,0,normal,115,0,1.5,flat,0,normal,1
+51,Male,typical angina,140,299,0,having ST-T wave abnormality,173,1,1.6,downsloping,0,reversable defect,0
+52,Male,typical angina,112,230,0,having ST-T wave abnormality,160,0,0.0,downsloping,1,normal,0
+64,Male,non-anginal pain,140,335,0,having ST-T wave abnormality,158,0,0.0,downsloping,0,normal,0
+59,Male,asymptomatic,170,288,0,normal,159,0,0.2,flat,0,reversable defect,0
+52,Male,typical angina,125,212,0,having ST-T wave abnormality,168,0,1.0,downsloping,2,reversable defect,0
+59,Male,asymptomatic,160,273,0,normal,125,0,0.0,downsloping,0,normal,0
+60,Female,asymptomatic,150,240,0,having ST-T wave abnormality,171,0,0.9,downsloping,0,normal,1
+41,Male,non-anginal pain,112,250,0,having ST-T wave abnormality,179,0,0.0,downsloping,0,normal,1
+41,Male,atypical angina,110,235,0,having ST-T wave abnormality,153,0,0.0,downsloping,0,normal,1
+56,Male,atypical angina,120,240,0,having ST-T wave abnormality,169,0,0.0,upsloping,0,normal,1
+56,Male,atypical angina,120,236,0,having ST-T wave abnormality,178,0,0.8,downsloping,0,normal,1
+48,Female,non-anginal pain,130,275,0,having ST-T wave abnormality,139,0,0.2,downsloping,0,normal,1
+39,Male,non-anginal pain,140,321,0,normal,182,0,0.0,downsloping,0,normal,1
+64,Male,asymptomatic,170,227,0,normal,155,0,0.6,flat,0,reversable defect,1
+57,Male,typical angina,140,192,0,having ST-T wave abnormality,148,0,0.4,flat,0,fixed defect,1
+59,Male,asymptomatic,160,273,0,normal,125,0,0.0,downsloping,0,normal,0
+60,Male,typical angina,130,206,0,normal,132,1,2.4,flat,2,reversable defect,0
+61,Male,typical angina,140,207,0,normal,138,1,1.9,downsloping,1,reversable defect,0
+43,Female,non-anginal pain,122,213,0,having ST-T wave abnormality,165,0,0.2,flat,0,normal,1
+54,Male,typical angina,120,188,0,having ST-T wave abnormality,113,0,1.4,flat,1,reversable defect,0
+59,Male,typical angina,138,271,0,normal,182,0,0.0,downsloping,0,normal,1
+57,Male,typical angina,132,207,0,having ST-T wave abnormality,168,1,0.0,downsloping,0,reversable defect,1
+57,Male,atypical angina,154,232,0,normal,164,0,0.0,downsloping,1,normal,0
+57,Male,typical angina,130,131,0,having ST-T wave abnormality,115,1,1.2,flat,1,reversable defect,0
+48,Male,typical angina,124,274,0,normal,166,0,0.5,flat,0,reversable defect,0
+70,Male,typical angina,145,174,0,having ST-T wave abnormality,125,1,2.6,upsloping,0,reversable defect,0
+57,Male,typical angina,165,289,1,normal,124,0,1.0,flat,3,reversable defect,0
+61,Male,typical angina,120,260,0,having ST-T wave abnormality,140,1,3.6,flat,1,reversable defect,0
+57,Male,typical angina,110,201,0,having ST-T wave abnormality,126,1,1.5,flat,0,fixed defect,1
+60,Female,typical angina,150,258,0,normal,157,0,2.6,flat,2,reversable defect,0
+63,Female,typical angina,150,407,0,normal,154,0,4.0,flat,3,reversable defect,0
+55,Female,typical angina,128,205,0,showing probable or definite left ventricular hypertrophy,130,1,2.0,flat,1,reversable defect,0
+64,Female,typical angina,180,325,0,having ST-T wave abnormality,154,1,0.0,downsloping,0,normal,1
+54,Male,typical angina,110,239,0,having ST-T wave abnormality,126,1,2.8,flat,1,reversable defect,0
+52,Male,typical angina,128,204,1,having ST-T wave abnormality,156,1,1.0,flat,0,error,0
+51,Male,typical angina,140,299,0,having ST-T wave abnormality,173,1,1.6,downsloping,0,reversable defect,0
+62,Female,non-anginal pain,130,263,0,having ST-T wave abnormality,97,0,1.2,flat,1,reversable defect,0
+59,Male,asymptomatic,178,270,0,normal,145,0,4.2,upsloping,0,reversable defect,1
+52,Male,atypical angina,134,201,0,having ST-T wave abnormality,158,0,0.8,downsloping,1,normal,1
+42,Female,typical angina,102,265,0,normal,122,0,0.6,flat,0,normal,1
+59,Male,typical angina,135,234,0,having ST-T wave abnormality,161,0,0.5,flat,0,reversable defect,1
+61,Male,asymptomatic,134,234,0,having ST-T wave abnormality,145,0,2.6,flat,2,normal,0
+42,Female,typical angina,102,265,0,normal,122,0,0.6,flat,0,normal,1
+62,Female,typical angina,140,268,0,normal,160,0,3.6,upsloping,2,normal,0
+59,Male,non-anginal pain,126,218,1,having ST-T wave abnormality,134,0,2.2,flat,1,fixed defect,0
+55,Male,atypical angina,130,262,0,having ST-T wave abnormality,155,0,0.0,downsloping,0,normal,1
+64,Male,typical angina,120,246,0,normal,96,1,2.2,upsloping,1,normal,0
+42,Male,typical angina,140,226,0,having ST-T wave abnormality,178,0,0.0,downsloping,0,normal,1
+50,Female,atypical angina,120,244,0,having ST-T wave abnormality,162,0,1.1,downsloping,0,normal,1
+62,Male,typical angina,120,267,0,having ST-T wave abnormality,99,1,1.8,flat,2,reversable defect,0
+50,Male,typical angina,144,200,0,normal,126,1,0.9,flat,0,reversable defect,0
+50,Male,non-anginal pain,140,233,0,having ST-T wave abnormality,163,0,0.6,flat,1,reversable defect,0
+58,Female,atypical angina,136,319,1,normal,152,0,0.0,downsloping,2,normal,0
+35,Male,typical angina,120,198,0,having ST-T wave abnormality,130,1,1.6,flat,0,reversable defect,0
+45,Male,typical angina,104,208,0,normal,148,1,3.0,flat,0,normal,1
+66,Male,typical angina,112,212,0,normal,132,1,0.1,downsloping,1,normal,0
+46,Male,typical angina,120,249,0,normal,144,0,0.8,downsloping,0,reversable defect,0
+65,Male,typical angina,135,254,0,normal,127,0,2.8,flat,1,reversable defect,0
+47,Male,non-anginal pain,130,253,0,having ST-T wave abnormality,179,0,0.0,downsloping,0,normal,1
+59,Male,asymptomatic,134,204,0,having ST-T wave abnormality,162,0,0.8,downsloping,2,normal,0
+38,Male,asymptomatic,120,231,0,having ST-T wave abnormality,182,1,3.8,flat,0,reversable defect,0
+39,Male,typical angina,118,219,0,having ST-T wave abnormality,140,0,1.2,flat,0,reversable defect,0
+58,Male,typical angina,146,218,0,having ST-T wave abnormality,105,0,2.0,flat,1,reversable defect,0
+44,Male,atypical angina,120,263,0,having ST-T wave abnormality,173,0,0.0,downsloping,0,reversable defect,1
+54,Male,typical angina,140,239,0,having ST-T wave abnormality,160,0,1.2,downsloping,0,normal,1
+61,Female,typical angina,130,330,0,normal,169,0,0.0,downsloping,0,normal,0
+57,Male,typical angina,130,131,0,having ST-T wave abnormality,115,1,1.2,flat,1,reversable defect,0
+54,Male,typical angina,110,206,0,normal,108,1,0.0,flat,1,normal,0
+42,Male,non-anginal pain,120,240,1,having ST-T wave abnormality,194,0,0.8,upsloping,0,reversable defect,1
+54,Male,typical angina,124,266,0,normal,109,1,2.2,flat,1,reversable defect,0
+60,Male,typical angina,130,206,0,normal,132,1,2.4,flat,2,reversable defect,0
+65,Male,typical angina,135,254,0,normal,127,0,2.8,flat,1,reversable defect,0
+40,Male,typical angina,152,223,0,having ST-T wave abnormality,181,0,0.0,downsloping,0,reversable defect,0
+51,Female,non-anginal pain,140,308,0,normal,142,0,1.5,downsloping,1,normal,1
+38,Male,asymptomatic,120,231,0,having ST-T wave abnormality,182,1,3.8,flat,0,reversable defect,0
+42,Male,non-anginal pain,130,180,0,having ST-T wave abnormality,150,0,0.0,downsloping,0,normal,1
+56,Male,atypical angina,120,240,0,having ST-T wave abnormality,169,0,0.0,upsloping,0,normal,1
+43,Male,non-anginal pain,130,315,0,having ST-T wave abnormality,162,0,1.9,downsloping,1,normal,1
+64,Male,non-anginal pain,140,335,0,having ST-T wave abnormality,158,0,0.0,downsloping,0,normal,0
+53,Male,typical angina,142,226,0,normal,111,1,0.0,downsloping,0,reversable defect,1
+49,Female,atypical angina,134,271,0,having ST-T wave abnormality,162,0,0.0,flat,0,normal,1
+57,Female,typical angina,140,241,0,having ST-T wave abnormality,123,1,0.2,flat,0,reversable defect,0
+52,Female,non-anginal pain,136,196,0,normal,169,0,0.1,flat,0,normal,1
+69,Female,asymptomatic,140,239,0,having ST-T wave abnormality,151,0,1.8,downsloping,2,normal,1
+65,Male,typical angina,120,177,0,having ST-T wave abnormality,140,0,0.4,downsloping,0,reversable defect,1
+66,Female,typical angina,178,228,1,having ST-T wave abnormality,165,1,1.0,flat,2,reversable defect,0
+56,Male,asymptomatic,120,193,0,normal,162,0,1.9,flat,0,reversable defect,1
+67,Female,non-anginal pain,152,277,0,having ST-T wave abnormality,172,0,0.0,downsloping,1,normal,1
+54,Female,non-anginal pain,160,201,0,having ST-T wave abnormality,163,0,0.0,downsloping,1,normal,1
+70,Male,typical angina,145,174,0,having ST-T wave abnormality,125,1,2.6,upsloping,0,reversable defect,0
+57,Male,typical angina,132,207,0,having ST-T wave abnormality,168,1,0.0,downsloping,0,reversable defect,1
+67,Male,typical angina,160,286,0,normal,108,1,1.5,flat,3,normal,0
+62,Female,non-anginal pain,130,263,0,having ST-T wave abnormality,97,0,1.2,flat,1,reversable defect,0
+54,Female,non-anginal pain,135,304,1,having ST-T wave abnormality,170,0,0.0,downsloping,0,normal,1
+45,Female,typical angina,138,236,0,normal,152,1,0.2,flat,0,normal,1
+53,Female,typical angina,130,264,0,normal,143,0,0.4,flat,0,normal,1
+62,Male,non-anginal pain,130,231,0,having ST-T wave abnormality,146,0,1.8,flat,3,reversable defect,1
+49,Female,typical angina,130,269,0,having ST-T wave abnormality,163,0,0.0,downsloping,0,normal,1
+50,Male,non-anginal pain,140,233,0,having ST-T wave abnormality,163,0,0.6,flat,1,reversable defect,0
+65,Female,non-anginal pain,140,417,1,normal,157,0,0.8,downsloping,1,normal,1
+69,Female,asymptomatic,140,239,0,having ST-T wave abnormality,151,0,1.8,downsloping,2,normal,1
+52,Female,non-anginal pain,136,196,0,normal,169,0,0.1,flat,0,normal,1
+58,Female,typical angina,100,248,0,normal,122,0,1.0,flat,0,normal,1
+52,Male,typical angina,108,233,1,having ST-T wave abnormality,147,0,0.1,downsloping,3,reversable defect,1
+57,Female,typical angina,140,241,0,having ST-T wave abnormality,123,1,0.2,flat,0,reversable defect,0
+44,Female,non-anginal pain,108,141,0,having ST-T wave abnormality,175,0,0.6,flat,0,normal,1
+76,Female,non-anginal pain,140,197,0,showing probable or definite left ventricular hypertrophy,116,0,1.1,flat,0,normal,1
+58,Male,typical angina,128,259,0,normal,130,1,3.0,flat,2,reversable defect,0
+60,Female,non-anginal pain,120,178,1,having ST-T wave abnormality,96,0,0.0,downsloping,0,normal,1
+53,Male,typical angina,140,203,1,normal,155,1,3.1,upsloping,0,reversable defect,0
+52,Male,atypical angina,120,325,0,having ST-T wave abnormality,172,0,0.2,downsloping,0,normal,1
+38,Male,non-anginal pain,138,175,0,having ST-T wave abnormality,173,0,0.0,downsloping,4,normal,1
+52,Male,non-anginal pain,172,199,1,having ST-T wave abnormality,162,0,0.5,downsloping,0,reversable defect,1
+52,Male,asymptomatic,118,186,0,normal,190,0,0.0,flat,0,fixed defect,1
+51,Male,non-anginal pain,125,245,1,normal,166,0,2.4,flat,0,normal,1
+43,Male,typical angina,110,211,0,having ST-T wave abnormality,161,0,0.0,downsloping,0,reversable defect,1
+39,Male,typical angina,118,219,0,having ST-T wave abnormality,140,0,1.2,flat,0,reversable defect,0
+63,Female,typical angina,108,269,0,having ST-T wave abnormality,169,1,1.8,flat,2,normal,0
+52,Male,atypical angina,128,205,1,having ST-T wave abnormality,184,0,0.0,downsloping,0,normal,1
+44,Male,typical angina,110,197,0,normal,177,0,0.0,downsloping,1,normal,0
+45,Male,typical angina,142,309,0,normal,147,1,0.0,flat,3,reversable defect,0
+57,Male,typical angina,140,192,0,having ST-T wave abnormality,148,0,0.4,flat,0,fixed defect,1
+39,Male,typical angina,118,219,0,having ST-T wave abnormality,140,0,1.2,flat,0,reversable defect,0
+67,Female,typical angina,106,223,0,having ST-T wave abnormality,142,0,0.3,downsloping,2,normal,1
+64,Male,typical angina,128,263,0,having ST-T wave abnormality,105,1,0.2,flat,1,reversable defect,1
+59,Male,typical angina,135,234,0,having ST-T wave abnormality,161,0,0.5,flat,0,reversable defect,1
+62,Male,non-anginal pain,130,231,0,having ST-T wave abnormality,146,0,1.8,flat,3,reversable defect,1
+55,Female,typical angina,180,327,0,showing probable or definite left ventricular hypertrophy,117,1,3.4,flat,0,normal,0
+57,Male,atypical angina,154,232,0,normal,164,0,0.0,downsloping,1,normal,0
+60,Male,typical angina,140,293,0,normal,170,0,1.2,flat,2,reversable defect,0
+71,Female,atypical angina,160,302,0,having ST-T wave abnormality,162,0,0.4,downsloping,2,normal,1
+56,Male,atypical angina,120,236,0,having ST-T wave abnormality,178,0,0.8,downsloping,0,normal,1
+60,Male,typical angina,117,230,1,having ST-T wave abnormality,160,1,1.4,downsloping,2,reversable defect,0
+50,Female,typical angina,110,254,0,normal,159,0,0.0,downsloping,0,normal,1
+43,Male,typical angina,132,247,1,normal,143,1,0.1,flat,4,reversable defect,0
+59,Male,typical angina,110,239,0,normal,142,1,1.2,flat,1,reversable defect,0
+44,Male,atypical angina,120,263,0,having ST-T wave abnormality,173,0,0.0,downsloping,0,reversable defect,1
+56,Female,typical angina,134,409,0,normal,150,1,1.9,flat,2,reversable defect,0
+54,Male,typical angina,120,188,0,having ST-T wave abnormality,113,0,1.4,flat,1,reversable defect,0
+42,Male,typical angina,136,315,0,having ST-T wave abnormality,125,1,1.8,flat,0,fixed defect,0
+67,Male,typical angina,125,254,1,having ST-T wave abnormality,163,0,0.2,flat,2,reversable defect,0
+64,Male,typical angina,145,212,0,normal,132,0,2.0,flat,2,fixed defect,0
+42,Male,typical angina,140,226,0,having ST-T wave abnormality,178,0,0.0,downsloping,0,normal,1
+66,Male,typical angina,112,212,0,normal,132,1,0.1,downsloping,1,normal,0
+52,Male,typical angina,108,233,1,having ST-T wave abnormality,147,0,0.1,downsloping,3,reversable defect,1
+51,Female,non-anginal pain,140,308,0,normal,142,0,1.5,downsloping,1,normal,1
+55,Female,typical angina,128,205,0,showing probable or definite left ventricular hypertrophy,130,1,2.0,flat,1,reversable defect,0
+58,Male,non-anginal pain,140,211,1,normal,165,0,0.0,downsloping,0,normal,1
+56,Male,asymptomatic,120,193,0,normal,162,0,1.9,flat,0,reversable defect,1
+42,Male,atypical angina,120,295,0,having ST-T wave abnormality,162,0,0.0,downsloping,0,normal,1
+40,Male,typical angina,152,223,0,having ST-T wave abnormality,181,0,0.0,downsloping,0,reversable defect,0
+51,Male,typical angina,140,299,0,having ST-T wave abnormality,173,1,1.6,downsloping,0,reversable defect,0
+45,Male,atypical angina,128,308,0,normal,170,0,0.0,downsloping,0,normal,1
+48,Male,atypical angina,110,229,0,having ST-T wave abnormality,168,0,1.0,upsloping,0,reversable defect,0
+58,Male,typical angina,114,318,0,showing probable or definite left ventricular hypertrophy,140,0,4.4,upsloping,3,fixed defect,0
+44,Female,non-anginal pain,108,141,0,having ST-T wave abnormality,175,0,0.6,flat,0,normal,1
+58,Male,typical angina,128,216,0,normal,131,1,2.2,flat,3,reversable defect,0
+65,Male,asymptomatic,138,282,1,normal,174,0,1.4,flat,1,normal,0
+53,Male,typical angina,123,282,0,having ST-T wave abnormality,95,1,2.0,flat,2,reversable defect,0
+41,Male,typical angina,110,172,0,normal,158,0,0.0,downsloping,0,reversable defect,0
+47,Male,typical angina,112,204,0,having ST-T wave abnormality,143,0,0.1,downsloping,0,normal,1
+59,Male,atypical angina,140,221,0,having ST-T wave abnormality,164,1,0.0,downsloping,0,normal,1
+60,Male,typical angina,125,258,0,normal,141,1,2.8,flat,1,reversable defect,0
+47,Male,typical angina,110,275,0,normal,118,1,1.0,flat,1,normal,0
+50,Female,typical angina,110,254,0,normal,159,0,0.0,downsloping,0,normal,1
+54,Male,typical angina,120,188,0,having ST-T wave abnormality,113,0,1.4,flat,1,reversable defect,0
