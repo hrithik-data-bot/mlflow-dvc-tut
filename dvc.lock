@@ -1,0 +1,51 @@
+schema: '2.0'
+stages:
+  data-ingestion:
+    cmd: python src/data_ingestion.py
+    deps:
+    - path: src/data_ingestion.py
+      hash: md5
+      md5: 32c531678fe5d2d24f01208c1f6c7576
+      size: 626
+    outs:
+    - path: data/raw
+      hash: md5
+      md5: e927fe5033eae7c83add7d3bd33e5b28.dir
+      size: 37970
+      nfiles: 1
+  feature-engineering:
+    cmd: python src/feature_engineering.py
+    deps:
+    - path: data/raw
+      hash: md5
+      md5: e927fe5033eae7c83add7d3bd33e5b28.dir
+      size: 37970
+      nfiles: 1
+    - path: src/feature_engineering.py
+      hash: md5
+      md5: 64d2e919415b90e5655bcde52670beeb
+      size: 1547
+    outs:
+    - path: data/interim
+      hash: md5
+      md5: 9d3234b89f37043def7192e5b3cbc1b9.dir
+      size: 89491
+      nfiles: 1
+  data-preprocessing:
+    cmd: python src/data_preprocessing.py
+    deps:
+    - path: data/interim
+      hash: md5
+      md5: 9d3234b89f37043def7192e5b3cbc1b9.dir
+      size: 89491
+      nfiles: 1
+    - path: src/data_preprocessing.py
+      hash: md5
+      md5: 0204c6576e564fce0319cf9c281d60a9
+      size: 991
+    outs:
+    - path: data/final
+      hash: md5
+      md5: 5fe9d8add34951fef48d959d126809d7.dir
+      size: 91572
+      nfiles: 1
