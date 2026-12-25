@@ -20,6 +20,6 @@ if __name__ == "__main__":
     data = ingestion(data_path=DATASET_PATH)
     print(f"Downloaded data from {DATASET_PATH}")
     print(f"\n{data.head()}")
-    path = os.path.join("data/raw", 'heat_raw.csv')
+    path = os.path.join("data/raw", 'heart_raw.csv')
     data.to_csv(path, index=False)
     print(f"Data saved to {path}")
