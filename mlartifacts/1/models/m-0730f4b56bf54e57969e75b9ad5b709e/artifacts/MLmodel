@@ -1,0 +1,48 @@
+artifact_path: mlflow-artifacts:/1/models/m-0730f4b56bf54e57969e75b9ad5b709e/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.10.6
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.7.2
+    skops_trusted_types:
+    - sklearn.tree._tree.Tree
+is_signature_from_type_hint: false
+mlflow_version: 3.18.2
+model_id: m-0730f4b56bf54e57969e75b9ad5b709e
+model_size_bytes: 13996512
+model_uuid: m-0730f4b56bf54e57969e75b9ad5b709e
+prompts: null
+run_id: 6f93a4a5ba2448428fa5eebcba4eae4b
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "long", "name": "age", "required": true}, {"type": "long", "name":
+    "sex", "required": true}, {"type": "long", "name": "trestbps", "required": true},
+    {"type": "long", "name": "chol", "required": true}, {"type": "long", "name": "fbs",
+    "required": true}, {"type": "long", "name": "thalach", "required": true}, {"type":
+    "long", "name": "exang", "required": true}, {"type": "double", "name": "oldpeak",
+    "required": true}, {"type": "long", "name": "ca", "required": true}, {"type":
+    "boolean", "name": "atypical angina", "required": true}, {"type": "boolean", "name":
+    "non-anginal pain", "required": true}, {"type": "boolean", "name": "typical angina",
+    "required": true}, {"type": "boolean", "name": "having ST-T wave abnormality",
+    "required": true}, {"type": "boolean", "name": "normal", "required": true}, {"type":
+    "boolean", "name": "downsloping", "required": true}, {"type": "boolean", "name":
+    "upsloping", "required": true}, {"type": "boolean", "name": "fixed defect", "required":
+    true}, {"type": "boolean", "name": "normal.1", "required": true}, {"type": "boolean",
+    "name": "reversable defect", "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-12-26 00:26:41.043864'

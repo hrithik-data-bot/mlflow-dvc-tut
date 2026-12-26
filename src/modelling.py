@@ -30,16 +30,28 @@ lr_model = LogisticRegression()
  
 with mlflow.start_run():
 
-    lr_model.fit(X_train, y_train)
-    y_pred = lr_model.predict(X_test)
-
-    mlflow.log_params(lr_model.get_params())
+    # lr_model.fit(X_train, y_train)
+    # y_pred = lr_model.predict(X_test)
+    # mlflow.log_params(lr_model.get_params())
+    
+    rf_model.fit(X_train, y_train)
+    y_pred = rf_model.predict(X_test)
+    mlflow.log_params(rf_model.get_params())
 
     mlflow.log_metric('accuracy', accuracy_score(y_pred=y_pred, y_true=y_test))
     mlflow.log_metric('precision', precision_score(y_pred=y_pred, y_true=y_test))
     mlflow.log_metric('recall', recall_score(y_pred=y_pred, y_true=y_test))
 
     mlflow.set_tags({'author': 'hrithik', 'dataset': 'heart disease',
-                    'model':'LogisticRegression', 'problem':'classification'})
+                    'model':'RandomForest', 'problem':'classification'})
 
     signature = infer_signature(model_input=X_train, model_output=y_train)
+
+    model_info = mlflow.sklearn.log_model(sk_model=rf_model, artifact_path='heart-disease-best-model',
+                                          signature=signature, input_example=X_train,
+                                          registered_model_name='Random Forest Model', 
+                                          skops_trusted_types=['sklearn.tree._tree.Tree'])
+
+    model_uri = model_info.model_uri
+    validate_serving_input(model_uri=model_uri,
+                           serving_input=convert_input_example_to_serving_input(X_train))
